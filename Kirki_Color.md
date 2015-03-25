@@ -69,3 +69,15 @@ Kirki_Color::adjust_brightness( $color, $steps );
 * `$steps` (integer): a value between -255 (darken) and 255 (lighten)
 
 Returns string: the sanitized hex color after the darken/lighten calculations have been applied.
+
+## mix_colors
+
+```php
+Kirki_Color::mix_colors( $color1, $color2, $percentage );
+```
+
+* `$color1` (string) a hex color
+* `$color2` (string) a hex color
+* `$percentage` (float) a value between 0 and 100. It represents the percent of the first color to be used it the mix. default is 50 (equal mix)
+
+Returns string: the sanitized hex color after the color mixing calculations.
