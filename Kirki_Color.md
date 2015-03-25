@@ -59,3 +59,13 @@ Kirki_Color::get_brightness( $color );
 
 Returns float: a value between 0 and 255 (white has a brightness of 255, black has a brightness of 0)
 
+## adjust_brightness
+
+```php
+Kirki_Color::adjust_brightness( $color, $steps );
+```
+
+* `$color` (string): can be any hex color.
+* `$steps` (integer): a value between -255 (darken) and 255 (lighten)
+
+Returns string: the sanitized hex color after the darken/lighten calculations have been applied.
