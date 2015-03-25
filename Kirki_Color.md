@@ -48,3 +48,14 @@ Returns string of the rgba color, ready to use in your CSS.
 
 **Note**: If the opacity used is between 0 and 1, it will be converted to a value between 1 and 100.
 So If you use an opacity of 0.7, it will be translated to a 70% opacity, exactly the same as an opacity with a value of 70.
+
+## get_brightness
+
+```php
+Kirki_Color::get_brightness( $color );
+```
+
+* `$color` (string): can be any hex color.
+
+Returns float: a value between 0 and 255 (white has a brightness of 255, black has a brightness of 0)
+
