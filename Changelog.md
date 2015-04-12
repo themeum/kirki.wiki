@@ -1,4 +1,4 @@
-**0.8.4**
+**0.8.4**<br>
 _April 6, 2014, dev time: 0.5 hours_
 
 * Fix: Color sanitization was distorting 0 characters in the color hex.
