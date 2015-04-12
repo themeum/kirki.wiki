@@ -6,7 +6,7 @@ _April 6, 2014, dev time: 0.5 hours_
 * Fix: Sanitizing more properties in the Fields class
 * Fix: removing remnant double-sanitization calls from the controls classes
 
-**0.8.3**
+**0.8.3**<br>
 _April 5, 2014, dev time: 28 hours_
 
 * New: Introduce a Field class
@@ -29,17 +29,17 @@ _April 5, 2014, dev time: 28 hours_
 * New: Add a static 'prepare' method to the ScriptRegistry class
 * Fix: Issues with the URL when Kirki is embedded in a theme
 
-**0.8.2**
+**0.8.2**<br>
 _March 30, 2015, dev time: 5 minutes_
 
 * Fix: Autoloader could not properly include files due to strtolower()
 
-**0.8.1**
+**0.8.1**<br>
 _March 30, 2015, dev time: 30 minutes_
 
 * Fix: Translation strings now overridable using the config filter.
 
-**0.8.0**
+**0.8.0**<br>
 _March 30, 2015, dev time: 32 hours_
 
 * Improvement: OOP redesign (props @vpratfr)
@@ -59,7 +59,7 @@ _March 30, 2015, dev time: 32 hours_
 * Tweak: Deprecating the group_title control in favor of the new custom control
 * Tweak: Changed the CSS for checkboxes
 
-**0.7.1**
+**0.7.1**<br>
 _March 15, 2015, dev time: 2 hours_
 
 * Removed: Remove the `kirki_get_option` function that was introduced in 0.7 as it's not working properly yet.
@@ -67,7 +67,7 @@ _March 15, 2015, dev time: 2 hours_
 * Tweak: `logo_image` now injects an `img` element instead of a `div` with custom background
 * New: Added `description` argument in the kirki configuration (replaces the theme description)
 
-**0.7**
+**0.7**<br>
 _March 14, 2015, dev time: 10 hours_
 
 * Fix: Array to string conversion that happened conditionally when used with googlefonts. (props @groucho75)
@@ -88,7 +88,7 @@ _March 14, 2015, dev time: 10 hours_
 * Tweak: Using WordPress core controls instead of custom ones when those are available
 * Tweak: Separate logic for multiple-type controls that were using the "mode" argument. This has been deprecated in favor of completely separate control types.
 
-**0.6.2**
+**0.6.2**<br>
 _March 2, 2015, dev time: 3 hours_
 
 * Fix: Frontend styles were not properly enqueued (props @dmgawel)
@@ -98,13 +98,13 @@ _March 2, 2015, dev time: 3 hours_
 * Fix: Required script
 * Fix: \'_opacity\' was added to a lot of controls by mistake. Removed it and wrote a migration script.
 
-**0.6.1**
+**0.6.1**<br>
 _February 25, 2015, dev time: 1 hours_
 
 * Fix: Sortables controls had a JS conflict
 * Fix: Switches & Toggles were not properly working
 
-**0.6.0**
+**0.6.0**<br>
 _February 25, 2015, dev time: 9 hours_
 
 * Fix: Tooltips now properly working
@@ -120,13 +120,13 @@ _February 25, 2015, dev time: 9 hours_
 * Fix: Double output CSS (props @agusmu)
 * New: Google fonts now parsed from a json file.
 
-**0.5.1**
+**0.5.1**<br>
 _January 22, 2015_
 
 * Fix: Transport defaults to refresh instead of postMessage
 * Fix: undefined index notice.
 
-**0.5**
+**0.5**<br>
 _January 21, 2015_
 
 * New: Automatic output of styles for generic controls.
@@ -143,7 +143,7 @@ _January 21, 2015_
 * Fix: Loading order for some files
 * Fix: Removed deprecated less_var argument
 
-**0.4**
+**0.4**<br>
 _October 25, 2014_
 
 * Fix: bugfix for selector
@@ -154,13 +154,13 @@ _October 25, 2014_
 * Fix: Updating CSS
 * Other minor improvements and bugfixes
 
-**0.3**
+**0.3**<br>
 _May 26, 2014_
 
 * new: added background field
 * new: added \'output\' argument to directly output the CSS
 
-**0.2**
+**0.2**<br>
 _May 9, 2014_
 
 * Initial version
