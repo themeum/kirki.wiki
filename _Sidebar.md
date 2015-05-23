@@ -13,3 +13,4 @@ Learn how to create groups for your controls and organise them in sections and p
 * [[description|description]]
 * [[help|help]]
 * [[choices|choices]]
+* [[output|output]]
