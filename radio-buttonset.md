@@ -1,0 +1,23 @@
+![Radio-Buttonset Field](https://raw.githubusercontent.com/aristath/kirki-docs/master/source/images/fields/radio-buttonset.gif)
+
+```php
+Kirki::add_field( '', array(
+    'type'        => 'radio-buttonset',
+    'setting'     => 'radio_buttonset_demo',
+    'label'       => __( 'This is the label', 'kirki' ),
+    'description' => __( 'This is the control description', 'kirki' ),
+    'help'        => __( 'This is some extra help text.', 'kirki' ),
+    'section'     => 'my_section',
+    'default'     => '',
+    'priority'    => 10,
+    'choices'     => array(
+        'option-1' => __( 'Option 1', 'kirki' ),
+        'option-2' => __( 'Option 2', 'kirki' ),
+        'option-3' => __( 'Option 3', 'kirki' ),
+    ),
+) );
+```
+
+The radio-buttonset fields are defined exactly like normal [[radio]] fields. The only difference is the way they are presented (as inline buttons).
+
+> Please keep in mind that you should always use WordPress's i18n functions for your labels and descriptions so they are translatable. More information on WordPress's i18n functions can be found on the [WordPress Codex](https://codex.wordpress.org/I18n_for_WordPress_Developers).
