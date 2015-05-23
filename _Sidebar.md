@@ -18,3 +18,4 @@ Learn how to create groups for your controls and organise them in sections and p
 * [[sanitize_callback|sanitize_callback]]
 * [[js_vars|js_vars]]
 * [[required|required]]
+* [[active_callback|active_callback]]
