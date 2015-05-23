@@ -22,37 +22,6 @@ Kirki allows you to use these field types:
 * [[palette]]
 * [[editor]]
 
-## Radio field
-
-```php
-<?php
-$fields[] = array(
-    'type'        => 'radio',
-    'setting'     => 'radio_demo',
-    'label'       => __( 'This is the label', 'kirki' ),
-    'description' => __( 'This is the control description', 'kirki' ),
-    'help'        => __( 'This is some extra help. You can use this to add some additional instructions for users. The main description should go in the "description" of the field, this is only to be used for help tips.', 'kirki' ),
-    'section'     => 'radio_section',
-    'default'     => 'option-1',
-    'priority'    => 10,
-    'choices'     => array(
-        'option-1' => __( 'Option 1', 'kirki' ),
-        'option-2' => __( 'Option 2', 'kirki' ),
-        'option-3' => __( 'Option 3', 'kirki' ),
-        'option-4' => __( 'Option 4', 'kirki' ),
-    ),
-);
-?>
-```
-
-![animated image of a radio field](/images/fields/radio.gif)
-
-On Radio fields, you can specify the options that will be available to your users by editing the `choices` argument and specifying an array of options in the form of `key => label`.
-
-<small>Please keep in mind that you should always use WordPress's i18n functions for your labels and descriptions so they are translatable. More information on WordPress's i18n functions can be found on the [WordPress Codex](https://codex.wordpress.org/I18n_for_WordPress_Developers).
-
-More information and details about the other arguments of this field can be found on the [Field Arguments](#field-arguments) section of these docs.</small>
-
 ## Checkbox field
 
 ```php
