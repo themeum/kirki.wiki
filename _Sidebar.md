@@ -8,6 +8,8 @@ Learn how to configure Kirki for your own use, how to create fields, and how to 
 
 ### Field Types
 
+Usage examples for all our field types. For more details on their arguments please see the _Field Arguments_ section below.
+
 * [[radio]]
 * [[checkbox]]
 * [[color]]
