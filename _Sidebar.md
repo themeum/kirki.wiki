@@ -15,3 +15,4 @@ Learn how to create groups for your controls and organise them in sections and p
 * [[choices|choices]]
 * [[output|output]]
 * [[transport|transport]]
+* [[sanitize_callback|sanitize_callback]]
