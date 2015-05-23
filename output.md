@@ -10,7 +10,7 @@ Kirki::add_config( 'dummy_config' );
 
 Kirki::add_field( 'dummy_config', array(
 	'type'     => 'slider',
-	'setting'  => 'my_setting',
+	'settings' => 'my_setting',
 	'label'    => __( 'Border width', 'translation_domain' ),
 	'section'  => 'my_section',
 	'default'  => 1,
