@@ -1,0 +1,1 @@
+Kirki is evolving! These docs apply to the [github version](https://github.com/reduxframework/kirki) of the plugin and not the stable version on [wordpress.org](https://wordpress.org/plugins/kirki/)
