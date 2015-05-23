@@ -2,9 +2,11 @@
 
 Learn how to configure Kirki for your own use, how to create fields, and how to group them in sections and panels.
 
+* [[Configuration]]
 * [[Creating Panels|Panels]]
 * [[Creating Sections|Sections]]
 * [[Creating Fields|Fields]]
+* [[Translating strings]]
 
 ### Field Types
 
