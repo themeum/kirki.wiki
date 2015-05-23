@@ -1,0 +1,1 @@
+There's an excellent tutorial on using `active_callback` in [Otto's blog](http://ottopress.com/2015/whats-new-with-the-customizer/)
