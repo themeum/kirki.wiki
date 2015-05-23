@@ -1,0 +1,41 @@
+Using the `output` argument you can specify if you want Kirki to automatically generate and apply CSS for various elements of your page.
+This is defined as an array of arrays and each array contains a CSS element, a CSS property, and - optionally - a unit.
+
+Based on these values Kirki will then automatically generate the necessary CSS and properly enqueue it to the `<head>` of your document so that your changes take effect immediately without the need to write any additional code.
+
+> Using the `output` argument of a slider control to automatically apply CSS that changes the `border-top-width` of elements with the `variable-top-border` class, and also the `border-bottom-width` of elements with the `variable-bottom-border` class:
+
+```php
+Kirki::add_config( 'dummy_config' );
+
+Kirki::add_field( 'dummy_config', array(
+	'type'     => 'slider',
+	'setting'  => 'my_setting',
+	'label'    => __( 'Border width', 'translation_domain' ),
+	'section'  => 'my_section',
+	'default'  => 1,
+	'priority' => 1,
+	'choices'  => array(
+		'min'  => 0,
+		'max'  => 20,
+		'step' => 1,
+	),
+	'output' => array(
+		array(
+			'element'  => '.variable-top-border',
+			'property' => 'border-top-width',
+			'units'    => 'px',
+		),
+		array(
+			'element'  => '.variable-bottom-border',
+			'property' => 'border-bottom-width',
+			'units'    => 'px',
+		),
+	),
+) );
+```
+As `element` you define a CSS element in your document that you want to affect.
+
+As `property` you can use any valid CSS property.
+
+As `units` you can use any valid CSS unit (for example `px`, `em`, `rem` etc.)
