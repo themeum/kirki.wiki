@@ -23,3 +23,4 @@ Usage examples for all our field types. For more details on their arguments plea
 * [[Google Fonts Integration]]
 * [[Embedding in a theme]]
 * [[Translating strings]]
+* [[Styling the Customizer]]
