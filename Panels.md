@@ -3,7 +3,7 @@ There are 2 methods you can use to create a new Panel:
 
 1. Using the WordPress Customizer API:
 
-```
+```php
 add_action( 'customize_register', function( $wp_customize ) {
 	$wp_customize->add_panel( 'panel_id', array(
         'priority'    => 10,
