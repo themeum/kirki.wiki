@@ -23,6 +23,7 @@ Kirki::add_field( '', array(
 ```
 
 The `background` fields have an array for default values.
+
 **Important**: read the [[default#background]] argument documentation for this field.
 
 **Important** Unlike all other fields, the background field does not accept an array on the `output` argument but a string containing the css elements where we want to apply the background.
