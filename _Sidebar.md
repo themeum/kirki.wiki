@@ -1,7 +1,8 @@
-### Wrappers
-Learn how to create groups for your controls and organise them in sections and panels
-* [[Panels|Panels]]
-* [[Sections|Sections]]
+### The basics
+Learn how to create fields, and how to group them in sections and panels.
+* [[Creating Panels|Panels]]
+* [[Creating Sections|Sections]]
+* [[Creating Fields|Fields]]
 
 ### Field Arguments
 * [[type|type]]
