@@ -14,3 +14,7 @@ Kirki::add_field( '', array(
 ```
 
 > Please keep in mind that you should always use WordPress's i18n functions for your labels and descriptions so they are translatable. More information on WordPress's i18n functions can be found on the [WordPress Codex](https://codex.wordpress.org/I18n_for_WordPress_Developers).
+
+## Known issues:
+
+This field **requires** that another, normal color control exists in your customizer. If not, then it will not work as it requires some objects loaded when the default color is loaded.
