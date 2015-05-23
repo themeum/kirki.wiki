@@ -6,7 +6,7 @@ These controls include:
 'choices' => array(
     'id1' => 'label-1',
     'id2' => 'label-2'
-)`
+)```
 * select
 	* `'choices' => array( 'id1' => 'label-1', 'id2' => 'label-2' )`
 * radio-image
