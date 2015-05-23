@@ -12,3 +12,4 @@ Learn how to create groups for your controls and organize them in sections and p
 * [[priority|priority]]
 * [[description|description]]
 * [[help|help]]
+* [[choices|choices]]
