@@ -1,6 +1,6 @@
 ### The Basics
 
-Learn how to create fields, and how to group them in sections and panels.
+Learn how to configure Kirki for your own use, how to create fields, and how to group them in sections and panels.
 
 * [[Creating Panels|Panels]]
 * [[Creating Sections|Sections]]
