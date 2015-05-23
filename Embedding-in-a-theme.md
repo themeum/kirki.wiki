@@ -11,6 +11,9 @@ In order to properly do that, please follow the instructions below:
 * Add a filter to change the URL that will be used for the plugin's assets. This can be done using the `kirki/config` filter:
 
 ```php
+/**
+ * Change the URL that will be used by Kirki to load its assets in the customizer.
+ */
 function kirki_demo_configuration_sample( $config ) {
 
     $args['url_path'] = get_stylesheet_directory_uri() . '/kirki/';
