@@ -17,3 +17,9 @@ Usage examples for all our field types. For more details on their arguments plea
 ### Field Arguments
 
 [[type]], [[settings]], [[label]], [[section]], [[default]], [[priority]], [[description]], [[help]], [[choices]], [[output]], [[transport]], [[sanitize_callback]], [[js_vars]], [[required]], [[active_callback]]
+
+### Other
+
+* [[Getting the values]]
+* [[Google Fonts Integration]]
+* [[Embedding in a theme]]
