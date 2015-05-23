@@ -22,31 +22,6 @@ Kirki allows you to use these field types:
 * [[palette]]
 * [[editor]]
 
-## Checkbox field
-
-```php
-<?php
-$fields[] = array(
-    'type'        => 'checkbox',
-    'setting'     => 'checkbox_demo',
-    'label'       => __( 'This is the label', 'kirki' ),
-    'description' => __( 'This is the control description', 'kirki' ),
-    'help'        => __( 'This is some extra help. You can add whatever you want here.', 'kirki' ),
-    'section'     => 'checkbox_section',
-    'default'     => 1,
-    'priority'    => 10,
-);
-?>
-```
-
-![animated image of a checkbox field](/images/fields/checkbox.gif)
-
-Checkbox fields can either be on, or off. As a result, the `default` argument can be defined as `1` (on) or `0` (off) and used as an integer and not a string (without any quotes).
-
-<small>Please keep in mind that you should always use WordPress's i18n functions for your labels and descriptions so they are translatable. More information on WordPress's i18n functions can be found on the [WordPress Codex](https://codex.wordpress.org/I18n_for_WordPress_Developers).
-
-More information and details about the other arguments of this field can be found on the [Field Arguments](#field-arguments) section of these docs.</small>
-
 ## Color Field
 
 ```php
