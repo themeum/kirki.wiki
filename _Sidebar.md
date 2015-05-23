@@ -1,10 +1,13 @@
-### The basics
+### The Basics
+
 Learn how to create fields, and how to group them in sections and panels.
+
 * [[Creating Panels|Panels]]
 * [[Creating Sections|Sections]]
 * [[Creating Fields|Fields]]
 
 ### Field Types
+
 * [[radio]]
 * [[checkbox]]
 * [[color]]
@@ -29,6 +32,7 @@ Learn how to create fields, and how to group them in sections and panels.
 * [[editor]]
 
 ### Field Arguments
+
 * [[type|type]]
 * [[settings|settings]]
 * [[label|label]]
