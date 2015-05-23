@@ -37,7 +37,7 @@ function my_custom_text_settings( $wp_customize ) {
 add_action( 'customize_register', 'my_custom_text_settings' );
 ```
 
-You can do the exact same thing using Kirki like this:
+Using Kirki however you can do the exact same thing easier and using less code:
 
 ```php
 Kirki::add_config( 'my_config', array(
