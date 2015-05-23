@@ -16,3 +16,4 @@ Learn how to create groups for your controls and organise them in sections and p
 * [[output|output]]
 * [[transport|transport]]
 * [[sanitize_callback|sanitize_callback]]
+* [[js_vars|js_vars]]
