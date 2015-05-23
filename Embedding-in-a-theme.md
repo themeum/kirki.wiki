@@ -12,7 +12,8 @@ In order to properly do that, please follow the instructions below:
 
 ```php
 /**
- * Change the URL that will be used by Kirki to load its assets in the customizer.
+ * Change the URL that will be used by Kirki
+ * to load its assets in the customizer.
  */
 function kirki_demo_configuration_sample( $config ) {
 
