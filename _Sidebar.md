@@ -4,7 +4,7 @@ Learn how to create fields, and how to group them in sections and panels.
 * [[Creating Sections|Sections]]
 * [[Creating Fields|Fields]]
 
-### [[Field Types]]
+### Field Types
 * [[radio]]
 * [[checkbox]]
 * [[color]]
