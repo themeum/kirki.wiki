@@ -1,7 +1,7 @@
 Panels are wrappers for sections, a way to group multiple sections together.
 There are 2 methods you can use to create a new Panel:
 
-1. Using the WordPress Customizer API:
+**1: Using the WordPress Customizer API:**
 
 ```php
 add_action( 'customize_register', function( $wp_customize ) {
@@ -13,7 +13,7 @@ add_action( 'customize_register', function( $wp_customize ) {
 } );
 ```
 
-2. Using the Kirki API:
+**2: Using the Kirki API:**
 
 ```php
 Kirki::add_panel( 'panel_id', array(
