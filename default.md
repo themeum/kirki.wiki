@@ -2,44 +2,44 @@ You can use the `default` argument to set the default value for your settings.
 
 Depending on the typo of control we're using this can be an integer, float, string, or even an array.
 
-### radio
+## radio
 (string)
 
-###checkbox
+##checkbox
 (boolean)
 
-### color
+## color
 (string)
 In color controls we can define the color value as a hex (example: `#0088CC`) or as an rgba value (example: `rgba(100,20,12,0.4)`)
 If we define the default value as an rgba color, then the control will have an alpha channel as well (opacity).
 
-### dropdown-pages
+## dropdown-pages
 (int/string)
 numeric value of the page ID 
 
-### image
+## image
 (string)
 URL to the image
 
-### select
+## select
 (string)
 
-### text
+## text
 (string)
 
-### textarea
+## textarea
 (string)
 
-### upload
+## upload
 (string)
 
-### radio-image
+## radio-image
 (string)
 
-### radio-buttonset
+## radio-buttonset
 (string)
 
-### background
+## background
 (array)
 The default value for background controls is an array containing the following items:
 
@@ -69,7 +69,7 @@ Leave empty if you don't want your background control to include repeat.
 * cover
 * contain
 
-#### attach
+#### `attach`
 
 (string) can be one of the following:
 
@@ -77,7 +77,7 @@ Leave empty if you don't want your background control to include repeat.
 * fixed
 * scroll
 
-#### position
+#### `position`
 
 (string) can be one of the following:
 
@@ -91,29 +91,29 @@ Leave empty if you don't want your background control to include repeat.
 * center-center
 * center-bottom
 
-#### opacity
+#### `opacity`
 
 (integer) any number from `0` to `100`. `0` is completely opaque, `100` is solid.
 
 CAUTION: If you don’t need to include all the controls for a background, then you can simply removing the default value for that property. Once you do, the corresponding control will be completely removed.
 
-### multicheck
+## multicheck
 (array)
 This is an array of strings.
 
-### slider
+## slider
 (integer/float)
 
-### switch
+## switch
 (boolean)
 
-### toggle
+## toggle
 (boolean)
 
-### sortable
+## sortable
 (array)
 This is an array of strings.
 
-### number
+## number
 (int/string)
 numeric value
