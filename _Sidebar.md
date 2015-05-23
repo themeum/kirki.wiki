@@ -6,3 +6,4 @@ Learn how to create groups for your controls and organize them in sections and p
 ### Field Arguments
 * [[type|type]]
 * [[settings|settings]]
+* [[label|label]]
