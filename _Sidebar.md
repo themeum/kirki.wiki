@@ -1,4 +1,4 @@
 ### Wrappers
-Learn how to group your controls in sections and panels
+Learn how to create groups for your controls and organize them in sections and panels
 * [[Panels|Panels]]
 * [[Sections|Sections]]
