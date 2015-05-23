@@ -59,7 +59,7 @@ function kirki_demo_configuration_sample_i18n( $config ) {
 
     $config['i18n'] = $strings;
 
-    return $args;
+    return $config;
 
 }
 add_filter( 'kirki/config', 'kirki_demo_configuration_sample_i18n' );
