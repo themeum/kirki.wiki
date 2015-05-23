@@ -1,5 +1,3 @@
-![Textarea Field](https://raw.githubusercontent.com/aristath/kirki-docs/master/source/images/fields/textarea.gif)
-
 ```php
 Kirki::add_field( '', array(
     'type'        => 'editor',
