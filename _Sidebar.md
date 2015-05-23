@@ -9,3 +9,4 @@ Learn how to create groups for your controls and organize them in sections and p
 * [[label|label]]
 * [[section|section]]
 * [[default|default]]
+* [[priority|priority]]
