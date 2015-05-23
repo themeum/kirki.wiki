@@ -13,6 +13,9 @@ Kirki::add_field( '', array(
 ) );
 ```
 
+* If your default value is an rgba value, then you can use either the `color` or the `color-alpha` values as the field `type`.
+* If your default value is a hex value, then you will have to specify `color-alpha` as the field's `type`.
+
 > Please keep in mind that you should always use WordPress's i18n functions for your labels and descriptions so they are translatable. More information on WordPress's i18n functions can be found on the [WordPress Codex](https://codex.wordpress.org/I18n_for_WordPress_Developers).
 
 ## Known issues:
