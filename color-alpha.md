@@ -1,9 +1,9 @@
-![Color Field](https://raw.githubusercontent.com/aristath/kirki-docs/master/source/images/fields/color-alpha.gif)
+![Color-Alpha Field](https://raw.githubusercontent.com/aristath/kirki-docs/master/source/images/fields/color-alpha.gif)
 
 ```php
 Kirki::add_field( '', array(
     'type'        => 'color-alpha',
-    'setting'     => 'color_demo',
+    'setting'     => 'color_alpha_demo',
     'label'       => __( 'This is the label', 'kirki' ),
     'description' => __( 'This is the control description', 'kirki' ),
     'help'        => __( 'This is some extra help text.', 'kirki' ),
