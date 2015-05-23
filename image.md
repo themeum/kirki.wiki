@@ -1,4 +1,4 @@
-![Color Field](https://raw.githubusercontent.com/aristath/kirki-docs/master/source/images/fields/image.gif)
+![Image Field](https://raw.githubusercontent.com/aristath/kirki-docs/master/source/images/fields/image.gif)
 
 ```php
 Kirki::add_field( '', array(
