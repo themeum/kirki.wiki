@@ -8,3 +8,4 @@ Learn how to create groups for your controls and organize them in sections and p
 * [[settings|settings]]
 * [[label|label]]
 * [[section|section]]
+* [[default|default]]
