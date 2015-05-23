@@ -8,6 +8,7 @@ Learn how to create fields, and how to group them in sections and panels.
 * [[radio]]
 * [[checkbox]]
 * [[color]]
+* [[color-alpha]]
 * [[dropdown-pages]]
 * [[image]]
 * [[select]]
