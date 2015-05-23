@@ -1,87 +1,26 @@
-# Field Types
-
-> Default WordPress method for adding a setting and a control:
-
-```php
-<?php
-/**
- * Register and add a text setting
- */
-function my_custom_text_setting( $wp_customize ) {
-
-	// Register the setting
-	$wp_customize->add_setting( 'my_setting', array(
-		'default'        => 'some-default-value',
-		'type'           => 'theme_mod',
-		'capability'     => 'edit_theme_options',
-	) );
-
-	// Add the control
-	$wp_customize->add_control( 'my_setting', array(
-		'label'       => __( 'My custom control', 'translation_domain' ),
-		'section'     => 'my_section',
-		'settings'    => 'my_setting',
-		'type'        => 'text',
-		'priority'    => 1
-    ) );
-}
-add_action( 'customize_register', 'my_custom_text_setting' );
-?>
-```
-
-> Exactly the same as before, but this time using Kirki:
-
-```php
-<?php
-/**
- * Create the setting
- */
-function my_custom_field( $fields ) {
-
-	$fields[] = array(
-		'type'     => 'text',
-		'setting'  => 'my_setting',
-		'label'    => __( 'My custom field', 'translation_domain' ),
-		'section'  => 'my_section',
-		'default'  => 'some-default-value',
-		'priority' => 1,
-	);
-
-	return $fields;
-}
-add_filter( 'kirki/fields', 'my_custom_field' );
-?>
-```
-
-WordPress core allows you to add a lot of fields in your customizer. This way you can add options to your theme without using an options framework like you needed a few years ago.
-
-We recommend you read [this blog post from Otto](ottopress.com/2012/how-to-leverage-the-theme-customizer-in-your-own-themes/) to learn the basics of how to use the WordPress customizer.
-
 Kirki allows you to use these field types:
 
-* * radio
-* checkbox
-* color
-* dropdown-pages
-* image
-* select
-* text
-* textarea
-* upload
-* radio-image
-* radio-buttonset
-* background
-* multicheck
-* slider
-* switch
-* toggle
-* sortable
-* number
-* custom
-* palette
-* editor
-
-For more information about each field type please keep reading below.
+* [[radio]]
+* [[checkbox]]
+* [[color]]
+* [[dropdown-pages]]
+* [[image]]
+* [[select]]
+* [[text]]
+* [[textarea]]
+* [[upload]]
+* [[radio-image]]
+* [[radio-buttonset]]
+* [[background]]
+* [[multicheck]]
+* [[slider]]
+* [[switch]]
+* [[toggle]]
+* [[sortable]]
+* [[number]]
+* [[custom]]
+* [[palette]]
+* [[editor]]
 
 ## Radio field
 
