@@ -14,18 +14,4 @@ Usage examples for all our field types. For more details on their arguments plea
 
 ### Field Arguments
 
-* [[type|type]]
-* [[settings|settings]]
-* [[label|label]]
-* [[section|section]]
-* [[default|default]]
-* [[priority|priority]]
-* [[description|description]]
-* [[help|help]]
-* [[choices|choices]]
-* [[output|output]]
-* [[transport|transport]]
-* [[sanitize_callback|sanitize_callback]]
-* [[js_vars|js_vars]]
-* [[required|required]]
-* [[active_callback|active_callback]]
+[[type]], [[settings]], [[label]], [[section]], [[default]], [[priority]], [[description]], [[help]], [[choices]], [[output]], [[transport]], [[sanitize_callback]], [[js_vars]], [[required]], [[active_callback]]
