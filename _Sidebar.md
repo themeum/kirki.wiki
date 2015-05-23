@@ -6,7 +6,6 @@ Learn how to configure Kirki for your own use, how to create fields, and how to 
 * [[Creating Panels|Panels]]
 * [[Creating Sections|Sections]]
 * [[Creating Fields|Fields]]
-* [[Translating strings]]
 
 ### Field Types
 
@@ -23,3 +22,4 @@ Usage examples for all our field types. For more details on their arguments plea
 * [[Getting the values]]
 * [[Google Fonts Integration]]
 * [[Embedding in a theme]]
+* [[Translating strings]]
