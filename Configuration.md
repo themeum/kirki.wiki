@@ -1,5 +1,5 @@
 ```php
-Kirki::add_config( $id, $args );
+Kirki::add_config( $config_id, $args );
 ```
 Kirki allows you to create configurations for your plugins or themes and group them by an `id`.
 All fields that are then linked to that ID will inherit the configuration properties.
