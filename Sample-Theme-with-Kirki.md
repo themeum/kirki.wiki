@@ -1,3 +1,5 @@
+![Kirki Toolkit Documentation](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/kirki-documentation.png)
+
 To get an idea on how to include Kirki in your own theme, you can download the [Sample Theme of Twentytwelve](https://github.com/aristath/twentytwelve-kirki) that has everything setup.
 
 The only problem right now is not adding the options, but finding what options to add. :)
