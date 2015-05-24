@@ -1,3 +1,5 @@
+![Kirki Toolkit Documentation](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/kirki-documentation.png)
+
 You can use the `default` argument to set the default value for your settings.
 
 Depending on the typo of control we're using this can be an integer, float, string, or even an array.
