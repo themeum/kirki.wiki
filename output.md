@@ -39,3 +39,32 @@ As `element` you define a CSS element in your document that you want to affect.
 As `property` you can use any valid CSS property.
 
 As `units` you can use any valid CSS unit (for example `px`, `em`, `rem` etc.)
+
+If you only want the CSS to be output to your document's `<head> when the value is not equal to the default value then you can do it like this:
+Kirki::add_config( 'dummy_config' );
+
+Kirki::add_field( 'dummy_config', array(
+    'type'     => 'slider',
+    'settings' => 'my_setting',
+    'label'    => __( 'Border width', 'translation_domain' ),
+    'section'  => 'my_section',
+    'default'  => 1,
+    'priority' => 1,
+    'choices'  => array(
+        'min'  => 0,
+        'max'  => 20,
+        'step' => 1,
+    ),
+    'output' => ( '1' != Kirki::get_option( 'dummy_config, 'my_setting' ) ) ? array(
+        array(
+            'element'  => '.variable-top-border',
+            'property' => 'border-top-width',
+            'units'    => 'px',
+        ),
+        array(
+            'element'  => '.variable-bottom-border',
+            'property' => 'border-bottom-width',
+            'units'    => 'px',
+        ),
+    ) : array(),
+) );
