@@ -1,3 +1,5 @@
+![Kirki Toolkit Documentation](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/kirki-documentation.png)
+
 Panels are wrappers for sections, a way to group multiple sections together.
 There are 2 methods you can use to create a new Panel:
 
