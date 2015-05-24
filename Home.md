@@ -1,4 +1,4 @@
-![Kirki Toolkit](https://ps.w.org/kirki/assets/banner-1544x500.png)
+![Kirki Toolkit](http://plugins.svn.wordpress.org/kirki/assets/banner-1544x500.png)
 # MEET KIRKI: The WordPress Customizer Toolkit.
 
 Kirki is **not a framework**.
