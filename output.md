@@ -1,3 +1,5 @@
+![Kirki Toolkit Documentation](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/kirki-documentation.png)
+
 Using the `output` argument you can specify if you want Kirki to automatically generate and apply CSS for various elements of your page.
 This is defined as an array of arrays and each array contains a CSS element, a CSS property, and - optionally - a unit.
 
