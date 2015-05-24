@@ -39,7 +39,10 @@ function my_custom_text_settings( $wp_customize ) {
 add_action( 'customize_register', 'my_custom_text_settings' );
 ```
 
-Using Kirki however you can do the exact same thing easier and using less code:
+We simplified the syntax and combined the setting creation with the controls creation.
+Using Kirki you can add fields (essentially the combination of a control with its setting) and you can do so writing less code.
+
+The above example would become like this with Kirki:
 
 ```php
 Kirki::add_config( 'my_config', array(
