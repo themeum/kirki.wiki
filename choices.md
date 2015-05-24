@@ -1,3 +1,5 @@
+![Kirki Toolkit Documentation](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/kirki-documentation.png)
+
 Some controls require you to define choices.
 These controls include:
 
