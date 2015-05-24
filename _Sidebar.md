@@ -1,5 +1,6 @@
 ### The Basics
-#### [[API]]
+
+* [[API]]
 
 Learn how to configure Kirki for your own use, how to create fields, and how to group them in sections and panels.
 
