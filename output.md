@@ -68,6 +68,6 @@ Kirki::add_field( 'dummy_config', array(
             'property' => 'border-bottom-width',
             'units'    => 'px',
         ),
-    ) : array(),
+    ) : null,
 ) );
 ```
