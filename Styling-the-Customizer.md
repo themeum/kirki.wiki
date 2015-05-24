@@ -6,10 +6,11 @@ Kirki allows you to change the styling of the customizer using the `kirki/config
  */
 function kirki_demo_configuration_sample_styling( $config ) {
 
-    $config['logo_image']   = 'http://kirki.org/images/logo.png';
+    $config['logo_image']   = 'http://kirki.org/img/kirki-new-logo-white.png';
     $config['description']  = __( 'The theme description.', 'kirki' );
     $config['color_accent'] = '#00bcd4';
     $config['color_back']   = '#455a64';
+    $config['width']        = '17%';
 
     return $config;
 
@@ -29,3 +30,6 @@ add_filter( 'kirki/config', 'kirki_demo_configuration_sample_styling' );
 * `color_back`
 
 	The background color. This will be used on sections & panels titles.
+* `width`
+
+	The width of the customizer. Use any valid CSS value like for example `24%`, `400px`, `25em` etc.
