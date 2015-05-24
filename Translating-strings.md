@@ -1,3 +1,5 @@
+![Kirki Toolkit Documentation](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/kirki-documentation.png)
+
 Kirki as a plugin is already translation-ready.
 
 However, in case you embed the plugin in a theme you may want to change the wording of some strings, or even change the textdomain to your own.
