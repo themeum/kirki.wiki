@@ -13,11 +13,11 @@ Learn how to configure Kirki for your own use, how to create fields, and how to 
 
 Usage examples for all our field types. For more details on their arguments please see the _Field Arguments_ section below.
 
-[[radio]], [[checkbox]], [[color]], [[color-alpha]], [[dropdown-pages]], [[image]], [[select]], [[text]], [[textarea]], [[upload]], [[radio-image]], [[radio-buttonset]], [[background]], [[multicheck]], [[slider]], [[switch]], [[toggle]], [[sortable]], [[number]], [[custom]], [[palette]], [[editor]]
+[[background]], [[checkbox]], [[color-alpha]], [[color]], [[custom]], [[dropdown-pages]], [[editor]], [[image]], [[multicheck]], [[number]], [[palette]], [[radio-buttonset]], [[radio-image]], [[radio]], [[select]], [[slider]], [[sortable]], [[switch]], [[text]], [[textarea]], [[toggle]], [[upload]]
 
 ### Field Arguments
 
-[[type]], [[settings]], [[label]], [[section]], [[default]], [[priority]], [[description]], [[help]], [[choices]], [[output]], [[transport]], [[sanitize_callback]], [[js_vars]], [[required]], [[active_callback]]
+[[active_callback]], [[choices]], [[default]], [[description]], [[help]], [[js_vars]], [[label]], [[output]], [[priority]], [[required]], [[sanitize_callback]], [[section]], [[settings]], [[transport]], [[type]]
 
 ### Other
 
