@@ -1,3 +1,4 @@
+![Kirki Toolkit](https://ps.w.org/kirki/assets/banner-1544x500.png?rev=1123910)
 # MEET KIRKI: The WordPress Customizer Toolkit.
 
 Kirki is **not a framework**.
