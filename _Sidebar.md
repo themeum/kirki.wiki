@@ -24,4 +24,5 @@ Usage examples for all our field types. For more details on their arguments plea
 * [[Embedding in a theme]]
 * [[Translating strings]]
 * [[Styling the Customizer]]
-* [[Color Manipulation with the Kirki_Color class|Kirki_Color]]
+* [[Security & Sanitization]]
+* [[Color Manipulation|Kirki_Color]]
