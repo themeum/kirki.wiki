@@ -66,7 +66,5 @@ Kirki::add_field( 'my_config', array(
 ) );
 ```
 
-WordPress core allows you to add a lot of fields in your customizer. This way you can add options to your theme without using an options framework like you needed a few years ago.
-
 We recommend you read [this blog post from Otto](ottopress.com/2012/how-to-leverage-the-theme-customizer-in-your-own-themes/) to learn the basics of how to use the WordPress customizer.
 and the [Handbook on WordPress.org](https://developer.wordpress.org/themes/advanced-topics/customizer-api/).
