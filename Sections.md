@@ -1,3 +1,5 @@
+![Kirki Toolkit Documentation](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/kirki-documentation.png)
+
 Sections are wrappers for fields, a way to group multiple fields together.
 All fields must belong to a section, no field can be an orphan.
 
