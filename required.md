@@ -1,3 +1,5 @@
+![Kirki Toolkit Documentation](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/kirki-documentation.png)
+
 You can use the `required` argument to conditionally show or hide your controls in the customizer based on the values of other controls.
 
 Internally this builds an `active_callback` function so if you specify an `active_callback` argument to your field, the `required` argument will no longer work as it will be overridden by your custom `active_callback` function.
