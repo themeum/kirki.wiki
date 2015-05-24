@@ -1,3 +1,5 @@
+![Kirki Toolkit Documentation](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/kirki-documentation.png)
+
 ![Kirki Toolkit](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/banner-1544x500.png)
 # MEET KIRKI: The WordPress Customizer Toolkit.
 
