@@ -1,3 +1,5 @@
+![Kirki Toolkit Documentation](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/kirki-documentation.png)
+
 The recommended method for using Kirki is to install it as a plugin.
 
 However in some cases we understand that you may need to instead include it as a library in your theme/plugin.
