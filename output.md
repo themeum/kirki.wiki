@@ -41,6 +41,8 @@ As `property` you can use any valid CSS property.
 As `units` you can use any valid CSS unit (for example `px`, `em`, `rem` etc.)
 
 If you only want the CSS to be output to your document's `<head> when the value is not equal to the default value then you can do it like this:
+
+```php
 Kirki::add_config( 'dummy_config' );
 
 Kirki::add_field( 'dummy_config', array(
@@ -68,3 +70,4 @@ Kirki::add_field( 'dummy_config', array(
         ),
     ) : array(),
 ) );
+```
