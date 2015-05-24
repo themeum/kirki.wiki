@@ -1,3 +1,5 @@
+![Kirki Toolkit Documentation](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/kirki-documentation.png)
+
 Kirki automatically integrates with Google Fonts.
 
 Though we have not included specific controls for these, we feel they are really not necessary. You are free to create `'select'` controls and on the `'choices'` argument use one of the following:
