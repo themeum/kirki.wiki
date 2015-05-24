@@ -1,3 +1,5 @@
+![Kirki Toolkit Documentation](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/kirki-documentation.png)
+
 Kirki allows you to change the styling of the customizer using the `kirki/config` filter:
 
 ```php
