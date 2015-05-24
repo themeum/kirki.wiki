@@ -1,3 +1,5 @@
+![Kirki Toolkit Documentation](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/kirki-documentation.png)
+
 **0.8.4**<br>
 _April 6, 2014, dev time: 0.5 hours_
 
