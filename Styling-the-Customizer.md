@@ -10,7 +10,7 @@ function kirki_demo_configuration_sample_styling( $config ) {
     $config['description']  = __( 'The theme description.', 'kirki' );
     $config['color_accent'] = '#00bcd4';
     $config['color_back']   = '#455a64';
-    $config['width']        = '17%';
+    $config['width']        = '20%';
 
     return $config;
 
