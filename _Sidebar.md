@@ -17,7 +17,7 @@ Usage examples for all our field types. For more details on their arguments plea
 
 # Field Arguments
 
-[[active_callback]], [[choices]], [[default]], [[description]], [[help]], [[js_vars]], [[label]], [[output]], [[priority]], [[required]], [[sanitize_callback]], [[section]], [[settings]], [[transport]], [[type]]
+[[active_callback]], [[choices]], [[default]], [[description]], [[help]], [[js_vars]], [[label]], [[output]], [[priority]], [[required]], [[sanitize_callback]], [[section]], [[settings]], [[transport]], [[type]][[variables]]
 
 # Other
 
