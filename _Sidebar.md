@@ -28,3 +28,4 @@ Usage examples for all our field types. For more details on their arguments plea
 * [[Styling the Customizer]]
 * [[Security & Sanitization]]
 * [[Color Manipulation|Kirki_Color]]
+* [[Registering new control types]]
