@@ -1,6 +1,6 @@
 Though you can create new control types for the WordPress Customizer using its API, you may want to register your control with Kirki as well so you can define fields using that control type directly.
 
-To do that you can 
+To do that you can write something like the example below:
 ```php
 /**
  * Wrapper function to make sure our control is added where it needs to be added.
@@ -22,3 +22,4 @@ function register_my_custom_control( $wp_customize ) {
 }
 add_action( 'customize_register', 'register_my_custom_control' );
 ```
+You can then create new fields using your own control simply be defining `notice` as your field's [[type]].
