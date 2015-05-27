@@ -25,6 +25,9 @@ function my_customizer( $wp_customize ) {
 }
 add_action( 'customize_register', 'my_customizer' );
 ```
+
+Using the Kirki API:
+
 ```php
 Kirki::add_field( '', array(
     'type'        => 'multicheck',
