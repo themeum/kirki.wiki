@@ -1,5 +1,26 @@
 ![Kirki Toolkit Documentation](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/kirki-documentation.png)
 
+Using the WordPress API:
+
+```php
+function my_customizer( $wp_customize ) {
+
+    $wp_customize->add_setting( 'my_setting', array(
+        'type'    => 'theme_mod',
+        'default' => '1',
+    ) );
+
+    $wp_customize->add_control( new Kirki_Controls_Toggle_Control( $wp_customize, 'my_setting', array(
+        'label'   => __( 'My Control', 'kirki' ),
+        'section' => 'my_section',
+    ) ) );
+
+}
+add_action( 'customize_register', 'my_customizer' );
+```
+
+Using the Kirki API:
+
 ```php
 Kirki::add_field( '', array(
     'type'        => 'toggle',
