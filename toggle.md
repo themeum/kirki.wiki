@@ -25,9 +25,7 @@ Using the Kirki API:
 Kirki::add_field( '', array(
     'type'        => 'toggle',
     'setting'     => 'toggle_demo',
-    'label'       => __( 'This is the label', 'kirki' ),
-    'description' => __( 'This is the control description', 'kirki' ),
-    'help'        => __( 'This is some extra help text.', 'kirki' ),
+    'label'       => __( 'My Control', 'kirki' ),
     'section'     => 'my_section',
     'default'     => '1',
     'priority'    => 10,
