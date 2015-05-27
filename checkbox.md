@@ -15,7 +15,7 @@ function my_customizer( $wp_customize ) {
         'type'     => 'checkbox',
         'priority' => 10,
         'section'  => 'my_section', // Required, core or custom.
-        'label'    => __( 'My COntrol', 'kirki' ),
+        'label'    => __( 'My Control', 'kirki' ),
     ) );
 
 }
