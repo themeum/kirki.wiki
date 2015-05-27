@@ -2,6 +2,27 @@
 
 ![Checkbox Field](https://raw.githubusercontent.com/aristath/kirki-docs/e7a608753b4ff52c3d6ee4b3851f55e6c2c8ddd1/images/fields/checkbox.gif)
 
+Using the WordPress Customizer API:
+```php
+function my_customizer( $wp_customize ) {
+
+    $wp_customize->add_setting( 'my_setting', array(
+        'type'    => 'theme_mod',
+        'default' => '1',
+    ) );
+
+    $wp_customize->add_control( 'my_setting', array(
+        'type'     => 'checkbox',
+        'priority' => 10,
+        'section'  => 'my_section', // Required, core or custom.
+        'label'    => __( 'My COntrol', 'kirki' ),
+    ) );
+
+}
+add_action( 'customize_register', 'my_customizer' );
+```
+Using the Kirki API:
+
 ```php
 Kirki::add_field( '', array(
     'type'        => 'checkbox',
