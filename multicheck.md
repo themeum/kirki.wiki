@@ -1,12 +1,35 @@
 ![Kirki Toolkit Documentation](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/kirki-documentation.png)
 
+Using the WordPress Customizer API:
+```php
+function my_customizer( $wp_customize ) {
+
+    $wp_customize->add_setting( 'my_setting', array(
+        'type'    => 'theme_mod',
+        'default' => array( 'option-1 ),
+    ) );
+
+    $wp_customize->add_control( new Kirki_Controls_MultiCheck_Control( $wp_customize, 'my_setting', array(
+        'label'   => __( 'My Control', 'kirki' ),
+        'section' => 'my_section',
+        'choices' => array(
+            'option-1' => __( 'Option 1', 'kirki' ),
+            'option-2' => __( 'Option 2', 'kirki' ),
+            'option-3' => __( 'Option 3', 'kirki' ),
+            'option-4' => __( 'Option 4', 'kirki' ),
+            'option-5' => __( 'Option 5', 'kirki' ),
+        ),
+        'sanitize_callback' => array( 'Kirki_Sanitize', 'multicheck' ),
+    ) ) );
+
+}
+add_action( 'customize_register', 'my_customizer' );
+```
 ```php
 Kirki::add_field( '', array(
     'type'        => 'multicheck',
-    'setting'     => 'multicheck_demo',
-    'label'       => __( 'This is the label', 'kirki' ),
-    'description' => __( 'This is the control description', 'kirki' ),
-    'help'        => __( 'This is some extra help text.', 'kirki' ),
+    'setting'     => 'my_setting',
+    'label'       => __( 'My Control', 'kirki' ),
     'section'     => 'my_section',
     'default'     => 'option-1',
     'priority'    => 10,
@@ -15,6 +38,7 @@ Kirki::add_field( '', array(
         'option-2' => __( 'Option 2', 'kirki' ),
         'option-3' => __( 'Option 3', 'kirki' ),
         'option-4' => __( 'Option 4', 'kirki' ),
+        'option-5' => __( 'Option 5', 'kirki' ),
     ),
 ) );
 ```
