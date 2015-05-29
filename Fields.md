@@ -47,6 +47,8 @@ function my_custom_text_settings( $wp_customize ) {
 add_action( 'customize_register', 'my_custom_text_settings' );
 ```
 
+You will be able to find examples on how to use our fields with the default WordPress Customizer API in the fields themselves (use the sidebar menu to access them). Please note that not all of them have been documented yet, this is still a work in progress.
+
 ===========================================
 
 For some projects you may find it convenient to write your fields in the form of an array of arrays. This array can then be hooked in the `kirki/fields` filter and your fields will be automatically added to the customizer. This syntax is simpler than the default Customizer API for most people and still allows you to make a lot of customizations.
