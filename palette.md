@@ -2,7 +2,7 @@
 
 ```php
 Kirki::add_field( '', array(
-    'type'        => 'custom',
+    'type'        => 'palette',
     'setting'     => 'custom_demo',
     'label'       => __( 'This is the label', 'kirki' ),
     'description' => __( 'This is the control description', 'kirki' ),
