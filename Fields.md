@@ -83,7 +83,7 @@ function my_custom_text_settings( $fields ) {
 add_filter( 'kirki/fields', 'my_custom_text_settings' );
 ```
 
-==========================================
+===========================================
 
 In other projects you may want to add your fields using static method calls. This is the method that we find offers great flexibility and potential without sacrificing the flexibility of the system:
 ```php
@@ -110,6 +110,8 @@ Kirki::add_field( 'my_config', array(
 	'default'  => 'some-default-value',
 ) );
 ```
+
+===========================================
 
 Please keep in mind that if you do work using the default WordPress customizer API, then you will not be able to take advantage of some of Kirki's more advanced features like automatic CSS output & calculations as well as automatic `postMessage` script generation.
 These features will only be available if you use the 2nd or 3rd method of adding your own fields.
