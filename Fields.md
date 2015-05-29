@@ -8,7 +8,7 @@ There are 3 implementations you can use:
 2. An array of arrays
 3. Static method calls
 
-The default WordPress Customizer syntax is one of the most versatile ways to use the Customizer. You should already be familiar with it and if you're not then we strongly advise you to read the Customizer Handbook on [[developer.wordpress.org](https://developer.wordpress.org/themes/advanced-topics/customizer-api/) before you decide you want to work with Kirki.
+The default WordPress Customizer syntax is one of the most versatile ways to use the Customizer. You should already be familiar with it and if you're not then we strongly advise you to read [this blog post from Otto](ottopress.com/2012/how-to-leverage-the-theme-customizer-in-your-own-themes/) to learn the basics of how to use the WordPress customizer and then the Customizer Handbook on [[developer.wordpress.org](https://developer.wordpress.org/themes/advanced-topics/customizer-api/) before you decide you want to work with Kirki.
 
 Example: adding a few fields using the WordPress Customizer API:
 ```php
@@ -46,6 +46,8 @@ function my_custom_text_settings( $wp_customize ) {
 }
 add_action( 'customize_register', 'my_custom_text_settings' );
 ```
+
+----------------------------------------
 
 For some projects you may find it convenient to write your fields in the form of an array of arrays. This array can then be hooked in the `kirki/fields` filter and your fields will be automatically added to the customizer. This syntax is simpler than the default Customizer API for most people and still allows you to make a lot of customizations.
 
@@ -107,5 +109,5 @@ Kirki::add_field( 'my_config', array(
 ) );
 ```
 
-We recommend you read [this blog post from Otto](ottopress.com/2012/how-to-leverage-the-theme-customizer-in-your-own-themes/) to learn the basics of how to use the WordPress customizer.
-and the [Handbook on WordPress.org](https://developer.wordpress.org/themes/advanced-topics/customizer-api/).
+Please keep in mind that if you do work using the default WordPress customizer API, then you will not be able to take advantage of some of Kirki's more advanced features like automatic CSS output & calculations as well as automatic `postMessage` script generation.
+These features will only be available if you use the 2nd or 3rd method of adding your own fields.
