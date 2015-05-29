@@ -47,7 +47,7 @@ function my_custom_text_settings( $wp_customize ) {
 add_action( 'customize_register', 'my_custom_text_settings' );
 ```
 
-----------------------------------------
+===========================================
 
 For some projects you may find it convenient to write your fields in the form of an array of arrays. This array can then be hooked in the `kirki/fields` filter and your fields will be automatically added to the customizer. This syntax is simpler than the default Customizer API for most people and still allows you to make a lot of customizations.
 
@@ -82,6 +82,8 @@ function my_custom_text_settings( $fields ) {
 }
 add_filter( 'kirki/fields', 'my_custom_text_settings' );
 ```
+
+==========================================
 
 In other projects you may want to add your fields using static method calls. This is the method that we find offers great flexibility and potential without sacrificing the flexibility of the system:
 ```php
