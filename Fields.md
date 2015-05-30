@@ -8,7 +8,7 @@ There are 3 implementations you can use:
 2. An array of arrays
 3. Static method calls
 
-The default WordPress Customizer syntax is one of the most versatile ways to use the Customizer. You should already be familiar with it and if you're not then we strongly advise you to read [this blog post from Otto](ottopress.com/2012/how-to-leverage-the-theme-customizer-in-your-own-themes/) to learn the basics of how to use the WordPress customizer and then the Customizer Handbook on [[developer.wordpress.org](https://developer.wordpress.org/themes/advanced-topics/customizer-api/) before you decide you want to work with Kirki.
+The default WordPress Customizer syntax is one of the most versatile ways to use the Customizer. You should already be familiar with it and if you're not then we strongly advise you to read [this blog post from Otto](http://ottopress.com/2012/how-to-leverage-the-theme-customizer-in-your-own-themes/) to learn the basics of how to use the WordPress customizer and then the Customizer Handbook on [[developer.wordpress.org](https://developer.wordpress.org/themes/advanced-topics/customizer-api/) before you decide you want to work with Kirki.
 
 Example: adding a few fields using the WordPress Customizer API:
 ```php
