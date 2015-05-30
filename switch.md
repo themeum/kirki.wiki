@@ -10,8 +10,9 @@ function my_customizer( $wp_customize ) {
     ) );
 
     $wp_customize->add_control( new Kirki_Controls_Switch_Control( $wp_customize, 'my_setting', array(
-        'label'   => __( 'My Control', 'kirki' ),
-        'section' => 'my_section',
+        'label'    => __( 'My Control', 'kirki' ),
+        'section'  => 'my_section',
+        'priority' => 10
     ) ) );
 
 }
