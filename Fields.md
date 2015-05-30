@@ -64,7 +64,7 @@ function my_custom_text_settings( $fields ) {
 		'section'     => 'my_section',
 		'settings'    => 'my_setting',
 		'type'        => 'text',
-		'priority'    => 10
+		'priority'    => 10,
 		'options_type' => 'theme_mod',
 		'capability'   => 'edit_theme_options',
 	);
@@ -74,7 +74,7 @@ function my_custom_text_settings( $fields ) {
 		'section'     => 'my_section',
 		'settings'    => 'my_setting_2',
 		'type'        => 'text',
-		'priority'    => 20
+		'priority'    => 20,
 		'options_type' => 'theme_mod',
 		'capability'   => 'edit_theme_options',
 	);
