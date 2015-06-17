@@ -86,14 +86,14 @@ Kirki::add_field( '', array(
 		'property' => 'font-size',
 		'units'    => 'px',
 	),
-        'transport'   => 'postMessage',
-        'js_vars'     => array(
-            array(
-                'element'  => 'body',
-                'function' => 'css',
-                'property' => 'font-size',
-                'units'    => 'px'
-            ),
+    'transport'   => 'postMessage',
+    'js_vars'     => array(
+        array(
+            'element'  => 'body',
+            'function' => 'css',
+            'property' => 'font-size',
+            'units'    => 'px'
         ),
+    ),
 ) );
 ```
