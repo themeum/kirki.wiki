@@ -49,7 +49,7 @@ Kirki::add_field( '', array(
 		'element'  => 'body',
 		'property' => 'font-subset',
 	),
-);
+) );
 
 Kirki::add_field( '', array(
 	'type'     => 'slider',
