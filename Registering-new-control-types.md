@@ -17,7 +17,9 @@ function register_my_custom_control( $wp_customize ) {
         }
     }
     // Register our custom control with Kirki
-    Kirki()->controls->control_types['notice'] = 'Kirki_Controls_Notice_Control';
+    add_filter( 'kirki/control_types', function( $controls ) {
+        $controls['notice'] = 'Kirki_Controls_Notice_Control';
+    } );
 
 }
 add_action( 'customize_register', 'register_my_custom_control' );
