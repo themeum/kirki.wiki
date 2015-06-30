@@ -59,7 +59,7 @@ Kirki::add_field( 'dummy_config', array(
         'max'  => 20,
         'step' => 1,
     ),
-    'output' => ( '1' != Kirki::get_option( 'dummy_config, 'my_setting' ) ) ? array(
+    'output' => ( '1' != Kirki::get_option( 'dummy_config', 'my_setting' ) ) ? array(
         array(
             'element'  => '.variable-top-border',
             'property' => 'border-top-width',
