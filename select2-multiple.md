@@ -1,5 +1,7 @@
 ![Kirki Toolkit Documentation](https://raw.githubusercontent.com/aristath/kirki-docs/gh-pages/img/kirki-documentation.png)
 
+![Checkbox Field](https://raw.githubusercontent.com/aristath/kirki-docs/df25821b601c44f475577d811fc6121996d1286b/img/select2-multiple.gif)
+
 ```php
 Kirki::add_field( '', array(
     'type'        => 'select2-multiple',
