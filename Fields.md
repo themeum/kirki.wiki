@@ -65,8 +65,8 @@ function my_custom_text_settings( $fields ) {
 		'settings'    => 'my_setting',
 		'type'        => 'text',
 		'priority'    => 10,
-		'options_type' => 'theme_mod',
-		'capability'   => 'edit_theme_options',
+		'option_type' => 'theme_mod',
+		'capability'  => 'edit_theme_options',
 	);
 	
 	$fields[] = array(
@@ -75,8 +75,8 @@ function my_custom_text_settings( $fields ) {
 		'settings'    => 'my_setting_2',
 		'type'        => 'text',
 		'priority'    => 20,
-		'options_type' => 'theme_mod',
-		'capability'   => 'edit_theme_options',
+		'option_type' => 'theme_mod',
+		'capability'  => 'edit_theme_options',
 	);
 
 	return $fields;
@@ -90,8 +90,8 @@ add_filter( 'kirki/fields', 'my_custom_text_settings' );
 In other projects you may want to add your fields using static method calls. This is the method that we find offers great flexibility and potential without sacrificing the flexibility of the system:
 ```php
 Kirki::add_config( 'my_config', array(
-	'options_type' => 'theme_mod',
-	'capability'   => 'edit_theme_options',
+	'option_type' => 'theme_mod',
+	'capability'  => 'edit_theme_options',
 ) );
 
 Kirki::add_field( 'my_config', array(
