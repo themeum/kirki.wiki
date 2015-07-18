@@ -3,7 +3,7 @@
 ```php
 Kirki::add_field( '', array(
     'type'        => 'editor',
-    'setting'     => 'wysiwyg_editor_demo',
+    'settings'     => 'wysiwyg_editor_demo',
     'label'       => __( 'This is the label', 'kirki' ),
     'description' => __( 'This is the control description', 'kirki' ),
     'help'        => __( 'This is some extra help text.', 'kirki' ),
