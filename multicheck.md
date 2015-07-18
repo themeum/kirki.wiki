@@ -31,7 +31,7 @@ Using the Kirki API:
 ```php
 Kirki::add_field( '', array(
     'type'        => 'multicheck',
-    'setting'     => 'my_setting',
+    'settings'     => 'my_setting',
     'label'       => __( 'My Control', 'kirki' ),
     'section'     => 'my_section',
     'default'     => 'option-1',
