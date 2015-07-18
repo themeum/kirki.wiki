@@ -24,7 +24,7 @@ Using the Kirki API:
 ```php
 Kirki::add_field( '', array(
     'type'        => 'toggle',
-    'setting'     => 'toggle_demo',
+    'settings'     => 'toggle_demo',
     'label'       => __( 'My Control', 'kirki' ),
     'section'     => 'my_section',
     'default'     => '1',
