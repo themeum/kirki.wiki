@@ -5,7 +5,7 @@
 ```php
 Kirki::add_field( '', array(
     'type'        => 'radio-buttonset',
-    'setting'     => 'radio_buttonset_demo',
+    'settings'     => 'radio_buttonset_demo',
     'label'       => __( 'This is the label', 'kirki' ),
     'description' => __( 'This is the control description', 'kirki' ),
     'help'        => __( 'This is some extra help text.', 'kirki' ),
