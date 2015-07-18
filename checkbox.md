@@ -26,7 +26,7 @@ Using the Kirki API:
 ```php
 Kirki::add_field( '', array(
     'type'        => 'checkbox',
-    'setting'     => 'checkbox_demo',
+    'settings'     => 'checkbox_demo',
     'label'       => __( 'This is the label', 'kirki' ),
     'description' => __( 'This is the control description', 'kirki' ),
     'help'        => __( 'This is some extra help text.', 'kirki' ),
