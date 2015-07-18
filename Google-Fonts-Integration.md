@@ -24,7 +24,7 @@ In order to take advantage of this feature, you will have to define the `propert
  */
 Kirki::add_field( '', array(
 	'type'     => 'select',
-	'setting'  => 'base_typography_font_family',
+	'settings'  => 'base_typography_font_family',
 	'label'    => __( 'Font Family', 'example' ),
 	'section'  => 'base_typography',
 	'default'  => 'Roboto',
@@ -38,7 +38,7 @@ Kirki::add_field( '', array(
 
 Kirki::add_field( '', array(
 	'type'     => 'multicheck',
-	'setting'  => 'base_typography_subsets',
+	'settings'  => 'base_typography_subsets',
 	'label'    => __( 'Google-Font subsets', 'example' ),
 	'description' => __( 'The subsets used from Google\'s API.', 'example' ),
 	'section'  => 'base_typography',
@@ -53,7 +53,7 @@ Kirki::add_field( '', array(
 
 Kirki::add_field( '', array(
 	'type'     => 'slider',
-	'setting'  => 'base_typography_font_weight',
+	'settings'  => 'base_typography_font_weight',
 	'label'    => __( 'Font Weight', 'example' ),
 	'section'  => 'base_typography',
 	'default'  => 300,
@@ -71,7 +71,7 @@ Kirki::add_field( '', array(
 
 Kirki::add_field( '', array(
 	'type'     => 'slider',
-	'setting'  => 'base_typography_font_size',
+	'settings'  => 'base_typography_font_size',
 	'label'    => __( 'Font Size', 'example' ),
 	'section'  => 'base_typography',
 	'default'  => 14,
