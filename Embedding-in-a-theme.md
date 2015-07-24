@@ -17,11 +17,11 @@ In order to properly do that, please follow the instructions below:
  * Change the URL that will be used by Kirki
  * to load its assets in the customizer.
  */
-function kirki_demo_configuration_sample( $config ) {
+function kirki_update_url( $config ) {
 
     $config['url_path'] = get_stylesheet_directory_uri() . '/kirki/';
     return $config;
 
 }
-add_filter( 'kirki/config', 'kirki_demo_configuration_sample' );
+add_filter( 'kirki/config', 'kirki_update_url' );
 ```
