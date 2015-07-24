@@ -8,6 +8,7 @@ These controls include:
 * radio-buttonset
 * multicheck
 * sortable
+* switch
 
 Format:
 ```php
