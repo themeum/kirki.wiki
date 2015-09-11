@@ -1,4 +1,4 @@
-# [[Home]]d
+# [[Home]]
 
 # The Basics
 
