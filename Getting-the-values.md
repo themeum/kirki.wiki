@@ -4,13 +4,17 @@ To get the value of any of your settings we recommend using the WordPress core f
 
 When using **Theme Mods**
 ```php
-$value= get_theme_mod( 'option_name', 'default_value' );
+$value = get_theme_mod( 'option_name', 'default_value' );
 ```
 
 When using **Options**
 ```php
-$value= get_option( 'option_name', 'default_value' );
+$value = get_option( 'option_name', 'default_value' );
 ```
+
+When using **Serialized Options**
+$options = get_option( 'option_name', array() );
+$value   = ( isset( $options['setting_id'] ) ) ? $options['setting_id'] : 'default_value';
 
 ### Depreciated Method
 
