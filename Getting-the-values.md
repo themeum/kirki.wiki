@@ -14,7 +14,9 @@ $value= get_option( 'option_name', 'default_value' );
 
 ### Depreciated Method
 
-You you can use a Kirki function to retrieve your option. Whilst this works we recommend against using this function moving forward. If you are still using the function below please update your code so we can phase it out over time.
+You can use a Kirki function to retrieve your option. Whilst this works we recommend against using this function moving forward. 
+
+**If you are still using the function below please update your code so we can phase it out over time.**
 
 ```php
 $value = Kirki::get_option( $config_id, $option_id );
