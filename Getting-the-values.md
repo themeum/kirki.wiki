@@ -13,8 +13,10 @@ $value = get_option( 'option_name', 'default_value' );
 ```
 
 When using **Serialized Options**
+```php
 $options = get_option( 'option_name', array() );
 $value   = ( isset( $options['setting_id'] ) ) ? $options['setting_id'] : 'default_value';
+```
 
 ### Depreciated Method
 
