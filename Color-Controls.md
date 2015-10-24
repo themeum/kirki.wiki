@@ -43,3 +43,7 @@ Kirki::add_field( '', array(
     'priority'    => 10,
 ) );
 ```
+
+## Known Issues:
+
+`color-alpha` controls currently appear to be non-functional if there is not a single normal `color` control in the customizer.
