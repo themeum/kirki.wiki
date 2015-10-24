@@ -8,7 +8,7 @@
 
 Usage examples for all our field types. For more details on their arguments please see the _Field Arguments_ section below.
 
-* [[checkbox]]
+* [[Checkbox Controls]]
 * [[color-alpha]]
 * [[color]]
 * [[custom]]
@@ -26,10 +26,8 @@ Usage examples for all our field types. For more details on their arguments plea
 * [[select2-multiple]]
 * [[slider]]
 * [[sortable]]
-* [[switch]]
 * [[text]]
 * [[textarea]]
-* [[toggle]]
 * [[upload]]
 
 # Field Arguments
