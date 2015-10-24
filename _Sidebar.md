@@ -6,15 +6,13 @@
 
 # Field Categories
 
-# Field Types
-
 * [[Checkbox Controls]]
 * [[Color Controls]]
 
+# Other Field Types
+
 Usage examples for all our field types. For more details on their arguments please see the _Field Arguments_ section below.
 
-* [[color-alpha]]
-* [[color]]
 * [[custom]]
 * [[dropdown-pages]]
 * [[editor]]
