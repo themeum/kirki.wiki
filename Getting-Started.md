@@ -1,3 +1,5 @@
+![Kirki Toolkit Documentation](https://cloud.githubusercontent.com/assets/588688/10711934/9fe82206-7a93-11e5-8c6b-60e23a031c68.png)
+
 The Customizer in WordPress has a [WordPress Customizer API Reference](https://developer.wordpress.org/themes/advanced-topics/customizer-api/) that you should learn how to use.
 
 Kirki is not a replacement for that API, nor is it something that should be used without prior knowledge of the core WordPress Customizer APIs.
