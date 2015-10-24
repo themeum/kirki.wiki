@@ -8,6 +8,8 @@
 
 * [[Checkbox Controls]]
 * [[Color Controls]]
+* [[Select Controls]]
+* [[Radio Controls]]
 
 # Other Field Types
 
