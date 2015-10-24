@@ -4,7 +4,7 @@
 <?php
 $controls[] = array(
 	'type'     => 'text',
-	'settings'  => 'my_setting',
+	'settings' => 'my_setting',
 	'label'    => __( 'My custom control' ),
 	'section'  => 'my_section',
 	'default'  => 'some-default-value',

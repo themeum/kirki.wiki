@@ -1,7 +1,5 @@
 ![Kirki Toolkit Documentation](https://cloud.githubusercontent.com/assets/588688/10711934/9fe82206-7a93-11e5-8c6b-60e23a031c68.png)
 
-![Radio Field](https://raw.githubusercontent.com/aristath/kirki-docs/e7a608753b4ff52c3d6ee4b3851f55e6c2c8ddd1/images/fields/radio.gif)
-
 ```php
 Kirki::add_field( '', array(
     'type'        => 'radio',

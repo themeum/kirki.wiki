@@ -1,8 +1,8 @@
 ![Kirki Toolkit Documentation](https://cloud.githubusercontent.com/assets/588688/10711934/9fe82206-7a93-11e5-8c6b-60e23a031c68.png)
 
-![Checkbox Field](https://raw.githubusercontent.com/aristath/kirki-docs/e7a608753b4ff52c3d6ee4b3851f55e6c2c8ddd1/images/fields/checkbox.gif)
+You don't need Kirki to add a checkbox control.
+You can do it using the WordPress Customizer API:
 
-Using the WordPress Customizer API:
 ```php
 function my_customizer( $wp_customize ) {
 
@@ -21,12 +21,13 @@ function my_customizer( $wp_customize ) {
 }
 add_action( 'customize_register', 'my_customizer' );
 ```
-Using the Kirki API:
+
+If you're adding a checkbox as part of a larger project that requires Kirki, then you can add your field using the Kirki API:
 
 ```php
 Kirki::add_field( '', array(
     'type'        => 'checkbox',
-    'settings'     => 'checkbox_demo',
+    'settings'    => 'checkbox_demo',
     'label'       => __( 'This is the label', 'kirki' ),
     'description' => __( 'This is the control description', 'kirki' ),
     'help'        => __( 'This is some extra help text.', 'kirki' ),

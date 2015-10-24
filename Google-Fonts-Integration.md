@@ -24,28 +24,28 @@ In order to take advantage of this feature, you will have to define the `propert
  */
 Kirki::add_field( '', array(
 	'type'     => 'select',
-	'settings'  => 'base_typography_font_family',
+	'settings' => 'base_typography_font_family',
 	'label'    => __( 'Font Family', 'example' ),
 	'section'  => 'base_typography',
 	'default'  => 'Roboto',
 	'priority' => 20,
 	'choices'  => Kirki_Fonts::get_font_choices(),
-	'output' => array(
+	'output'   => array(
 		'element'  => 'body',
 		'property' => 'font-family',
 	),
 ) );
 
 Kirki::add_field( '', array(
-	'type'     => 'multicheck',
-	'settings'  => 'base_typography_subsets',
-	'label'    => __( 'Google-Font subsets', 'example' ),
+	'type'        => 'multicheck',
+	'settings'    => 'base_typography_subsets',
+	'label'       => __( 'Google-Font subsets', 'example' ),
 	'description' => __( 'The subsets used from Google\'s API.', 'example' ),
-	'section'  => 'base_typography',
-	'default'  => 'all',
-	'priority' => 22,
-	'choices'  => Kirki_Fonts::get_google_font_subsets(),
-	'output' => array(
+	'section'     => 'base_typography',
+	'default'     => 'all',
+	'priority'    => 22,
+	'choices'     => Kirki_Fonts::get_google_font_subsets(),
+	'output'      => array(
 		'element'  => 'body',
 		'property' => 'font-subset',
 	),
@@ -53,7 +53,7 @@ Kirki::add_field( '', array(
 
 Kirki::add_field( '', array(
 	'type'     => 'slider',
-	'settings'  => 'base_typography_font_weight',
+	'settings' => 'base_typography_font_weight',
 	'label'    => __( 'Font Weight', 'example' ),
 	'section'  => 'base_typography',
 	'default'  => 300,
@@ -63,31 +63,31 @@ Kirki::add_field( '', array(
 		'max'  => 900,
 		'step' => 100,
 	),
-	'output' => array(
+	'output'   => array(
 		'element'  => 'body',
 		'property' => 'font-weight',
 	),
 ) );
 
 Kirki::add_field( '', array(
-	'type'     => 'slider',
+	'type'      => 'slider',
 	'settings'  => 'base_typography_font_size',
-	'label'    => __( 'Font Size', 'example' ),
-	'section'  => 'base_typography',
-	'default'  => 14,
-	'priority' => 25,
-	'choices'  => array(
-		'min'  => 7,
-		'max'  => 48,
-		'step' => 1,
+	'label'     => __( 'Font Size', 'example' ),
+	'section'   => 'base_typography',
+	'default'   => 14,
+	'priority'  => 25,
+	'choices'   => array(
+		'min'   => 7,
+		'max'   => 48,
+		'step'  => 1,
 	),
 	'output' => array(
 		'element'  => 'body',
 		'property' => 'font-size',
 		'units'    => 'px',
 	),
-    'transport'   => 'postMessage',
-    'js_vars'     => array(
+    'transport' => 'postMessage',
+    'js_vars'   => array(
         array(
             'element'  => 'body',
             'function' => 'css',
