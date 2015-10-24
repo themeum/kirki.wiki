@@ -4,11 +4,15 @@
 
 * [[Getting Started]]
 
+# Field Categories
+
 # Field Types
+
+* [[Checkbox Controls]]
+* [[Color Controls]]
 
 Usage examples for all our field types. For more details on their arguments please see the _Field Arguments_ section below.
 
-* [[Checkbox Controls]]
 * [[color-alpha]]
 * [[color]]
 * [[custom]]
