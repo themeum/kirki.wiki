@@ -103,3 +103,44 @@ To create a field that will then use this configuration you can add your fields 
 ```php
 Kirki::add_field( 'my_theme', $field_args );
 ```
+
+## Adding Fields
+
+If you are familiar with the WordPress Customizer API then this will be a lot easier for you.
+To add a new simple text field using Kirki you will have to add the following to your project:
+
+```php
+Kirki::add_field( 'my_config', array(
+	'settings' => 'my_setting',
+	'label'    => __( 'My custom control', 'translation_domain' ),
+	'section'  => 'my_section',
+	'type'     => 'text',
+	'priority' => 10,
+	'default'  => 'some-default-value',
+) );
+```
+
+This of course requires that you have first created a `'my_config'` configuration as documented on the [Creating a Configuration for your Project](#creating-a-configuration-for-your-project) section above.
+
+What Kirki does internally would look something like this:
+```php
+function my_custom_text_settings( $wp_customize ) {
+
+	// Register the settings
+	$wp_customize->add_setting( 'my_setting', array(
+		'default'        => 'some-default-value',
+		'type'           => 'theme_mod',
+		'capability'     => 'edit_theme_options',
+	) );
+
+	// Add the controls
+	$wp_customize->add_control( 'my_setting', array(
+		'label'       => __( 'My custom control', 'translation_domain' ),
+		'section'     => 'my_section',
+		'settings'    => 'my_setting',
+		'type'        => 'text',
+		'priority'    => 10
+    ) );
+}
+add_action( 'customize_register', 'my_custom_text_settings' );
+```
