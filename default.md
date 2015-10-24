@@ -41,64 +41,6 @@ URL to the image
 ## radio-buttonset
 (string)
 
-## background
-(array)
-The default value for background controls is an array containing the following items:
-
-#### `color`
-
-(string) hex or rgba of the color we want to use. If an rgba value is used then the color-
-alpha field will be used and if a hex value is used as default then a color field will be used instead.
-`image`: (string), URL of the file we want to use for background. Leave empty if you don’t want to set a default image.
-
-#### `repeat`
-
-(string) can be one of the following:
-
-* no-repeat
-* repeat
-* repeat-x
-* repeat-y
-* inherit.
-
-Leave empty if you don't want your background control to include repeat.
-
-#### `size`
-
-(string) can be one of the following:
-
-* inherit
-* cover
-* contain
-
-#### `attach`
-
-(string) can be one of the following:
-
-* inherit
-* fixed
-* scroll
-
-#### `position`
-
-(string) can be one of the following:
-
-* left-top
-* left-center
-* left-bottom
-* right-top
-* right-center
-* right-bottom
-* center-top
-* center-center
-* center-bottom
-
-#### `opacity`
-
-(integer) any number from `0` to `100`. `0` is completely opaque, `100` is solid.
-
-CAUTION: If you don’t need to include all the controls for a background, then you can simply removing the default value for that property. Once you do, the corresponding control will be completely removed.
-
 ## multicheck
 (array)
 This is an array of strings.

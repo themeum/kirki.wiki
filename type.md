@@ -26,7 +26,6 @@ Kirki supports the following control types:
 * upload
 * radio-image
 * radio-buttonset
-* background
 * multicheck
 * slider
 * switch
