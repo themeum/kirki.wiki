@@ -2,4 +2,5 @@
 
 There's an excellent tutorial on using `active_callback` in [Otto's blog](http://ottopress.com/2015/whats-new-with-the-customizer/).
 
-Please also take a look at the [[output]] argument if you want to control the visibility of your controls based on the values of other controls.
+In Kirki you have the option to partially automate that and define field dependencies in fields so that you may control the visibility of a control based on the value of another control. You can do that using the [[required]] argument when defining a field.  
+Please note that when you define an `active_callback`, your custom callback will override the `required` argument if you're using it.
