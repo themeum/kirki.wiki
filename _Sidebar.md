@@ -13,7 +13,7 @@
 
 # Other Field Types
 
-Usage examples for all our field types. For more details on their arguments please see the _Field Arguments_ section below.
+Usage examples for other field types not documented above. For more details on their arguments please see the _Field Arguments_ section below.
 
 * [[custom]]
 * [[dropdown-pages]]
