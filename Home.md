@@ -10,33 +10,4 @@ An excellent handbook for the WordPress Customizer can be found on the [develope
 
 Our API is simply a wrapper for the default WordPress methods, simplifying the syntax and allowing you to write more with less code and taking advantage of some of our most advanced features.
 
-## Usage:
-
-First you will have to create a new [configuration](#configuration). Configurations have a unique ID and all fields that use the same `config_id` will inherit the properties of that configuration.
-
-Once you add your configuration you can then add [panels](#panels), [sections](#sections) and [fields](#fields). Please note that you should have at least 1 section in your customizer in order to be able to add fields. Fields can't be 'orphan', they have to be grouped in a section.
-
-
-#### Configuration:
-```php
-Kirki::add_config()
-```
-See [[Configuration]] for more details.
-
-#### Panels:
-```php
-Kirki::add_panel()
-```
-See [[Panels]] for more details.
-
-#### Sections:
-```php
-Kirki::add_section()
-```
-See [[Sections]] for more details.
-
-#### Fields:
-```php
-Kirki::add_field()
-```
-See [[Fields]] for more details.
+Please read the [[Getting Started]] guide for usage instructions
