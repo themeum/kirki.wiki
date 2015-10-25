@@ -7,6 +7,10 @@
 # Field Categories
 
 * [[Checkbox Controls]]
+  * checkbox
+  * switch
+  * toggle
+
 * [[Color Controls]]
 * [[Select Controls]]
 * [[Radio Controls]]
