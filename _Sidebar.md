@@ -19,6 +19,17 @@
   * [radio-buttonset](https://github.com/aristath/kirki/wiki/Radio-Controls#creating-a-radio-buttonset-control)
   * [radio-image](https://github.com/aristath/kirki/wiki/Radio-Controls#creating-a-radio-image-control)
   * [palette](https://github.com/aristath/kirki/wiki/Radio-Controls#creating-a-palette-control)
+* [[Numeric Controls]]
+  * number
+  * slider
+* [[Upload Controls]]
+  * upload
+  * image
+* [[Text Controls]]
+  * text
+  * textarea
+  * editor
+  * code
 
 # Other Field Types
 
