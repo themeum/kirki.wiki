@@ -29,10 +29,10 @@
   * [[text]]
   * [[textarea]]
   * [[editor]]
-  * code
+  * [[code]]
 * [[Composite Controls]]
-  * spacing
-  * typography
+  * [[spacing]]
+  * [[typography]]
 * [[Miscellaneous Controls]]
   * [[custom]]
   * [[dropdown-pages]]
