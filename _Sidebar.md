@@ -7,18 +7,18 @@
 # Field Categories
 
 * [[Checkbox Controls]]
-  * checkbox
-  * switch
-  * toggle
+  * [checkbox](https://github.com/aristath/kirki/wiki/checkbox-controls#creating-a-checkbox-control)
+  * [switch](https://github.com/aristath/kirki/wiki/checkbox-controls#creating-a-switch-control)
+  * [toggle](https://github.com/aristath/kirki/wiki/checkbox-controls#creating-a-toggle-control)
 * [[Color Controls]]
-  * color
-  * color-alpha
+  * [color](https://github.com/aristath/kirki/wiki/Color-Controls#creating-a-color-control)
+  * [color-alpha](https://github.com/aristath/kirki/wiki/Color-Controls#creating-a-color-alpha-control)
 * [[Select Controls]]
 * [[Radio Controls]]
-  * radio
-  * radio-buttonset
-  * radio-image
-  * palette
+  * [radio](https://github.com/aristath/kirki/wiki/Radio-Controls#creating-a-radio-control)
+  * [radio-buttonset](https://github.com/aristath/kirki/wiki/Radio-Controls#creating-a-radio-buttonset-control)
+  * [radio-image](https://github.com/aristath/kirki/wiki/Radio-Controls#creating-a-radio-image-control)
+  * [palette](https://github.com/aristath/kirki/wiki/Radio-Controls#creating-a-palette-control)
 
 # Other Field Types
 
