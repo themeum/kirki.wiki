@@ -44,39 +44,16 @@
 # Functionality Docs
 
 * [[Embedding in a theme]]
-* [[Getting the values of your controls]]
+* [[Getting the values of your fields]]
 * [[theme_mods vs options]]
 * [[Properly organizing your controls]]
 * [[Google Fonts Integration]]
-* [[Descriptions & Tooltips to controls]]
-* [[Control visibility of controls]]
-* [[Automating CSS output from controls]]
+* [[Descriptions & Tooltips for controls]]
+* [[Controls visibility]]
+* [[Automating CSS output]]
 * [[Automating postMessage scripts]]
 * [[Color Manipulation with Kirki_Color|Kirki_Color]]
 * [[Registering new control types]]
 * [[Translating strings]]
 * [[Styling the Customizer]]
 * [[Security & Sanitization]]
-
-# Field Arguments
-
-* [[active_callback]]
-* [[choices]]
-* [[default]]
-* [[description]]
-* [[help]]
-* [[js_vars]]
-* [[label]]
-* [[output]]
-* [[priority]]
-* [[required]]
-* [[sanitize_callback]]
-* [[section]]
-* [[settings]]
-* [[transport]]
-* [[type]]
-* [[variables]]
-
-# Other
-
-* [[Getting the values]]
