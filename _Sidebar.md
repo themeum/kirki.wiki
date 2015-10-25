@@ -28,10 +28,10 @@
   * [[upload]]
   * [[image]]
 * [[Text Controls]]
-  * [[text]]
-  * [[textarea]]
-  * [[editor]]
-  * [[code]]
+  * [text](https://github.com/aristath/kirki/wiki/Text-Controls#creating-a-text-control)
+  * [textarea](https://github.com/aristath/kirki/wiki/Text-Controls#creating-a-textarea-control)
+  * [editor](https://github.com/aristath/kirki/wiki/Text-Controls#creating-an-editor-control)
+  * [code](https://github.com/aristath/kirki/wiki/Text-Controls#creating-a-code-control)
 * [[Composite Controls]]
   * [[spacing]]
   * [[typography]]
