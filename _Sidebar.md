@@ -14,6 +14,8 @@
   * [color](https://github.com/aristath/kirki/wiki/Color-Controls#creating-a-color-control)
   * [color-alpha](https://github.com/aristath/kirki/wiki/Color-Controls#creating-a-color-alpha-control)
 * [[Select Controls]]
+  * [select](https://github.com/aristath/kirki/wiki/Select-Controls#creating-a-select-control)
+  * [multi-select](https://github.com/aristath/kirki/wiki/Select-Controls#creating-multi-select-controls)
 * [[Radio Controls]]
   * [radio](https://github.com/aristath/kirki/wiki/Radio-Controls#creating-a-radio-control)
   * [radio-buttonset](https://github.com/aristath/kirki/wiki/Radio-Controls#creating-a-radio-buttonset-control)
