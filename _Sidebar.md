@@ -10,11 +10,9 @@
   * checkbox
   * switch
   * toggle
-
 * [[Color Controls]]
   * color
   * color-alpha
-
 * [[Select Controls]]
 * [[Radio Controls]]
   * radio
