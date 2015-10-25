@@ -8,6 +8,6 @@ You can use Kirki to add configurations, fields, sections and panels to the cust
 This does not replace the WordPress Customizer API, you can still use the default WordPress methods and we advise you to familiarize yourselves with it.
 An excellent handbook for the WordPress Customizer can be found on the [developer.wordpress.org](https://developer.wordpress.org/themes/advanced-topics/customizer-api/) website.
 
-Our API is simply a wrapper for the default WordPress methods, simplifying the syntax and allowing you to write more with less code and taking advantage of some of our most advanced features.
+**Our API is simply a wrapper for the default WordPress methods, simplifying the syntax and allowing you to write more with less code and taking advantage of some of our most advanced features.**
 
 Please read the [[Getting Started]] guide for usage instructions
