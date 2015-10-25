@@ -1,4 +1,4 @@
-<img src="https://cloud.githubusercontent.com/assets/588688/10711934/9fe82206-7a93-11e5-8c6b-60e23a031c68.png" width="300">
+<img src="https://cloud.githubusercontent.com/assets/588688/10711934/9fe82206-7a93-11e5-8c6b-60e23a031c68.png" style="width:300px;">
 
 WordPress Core already allows you to create checkbox controls.
 However in some cases you may want to enrich those, either to better convey your message, or to visually enrich the user experience.
