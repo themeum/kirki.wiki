@@ -3,6 +3,7 @@
 # The Basics
 
 * [[Getting Started]]
+* [[Field Structure]]
 
 # Field Categories
 
