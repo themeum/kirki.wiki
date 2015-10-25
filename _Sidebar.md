@@ -20,15 +20,15 @@
   * [radio-image](https://github.com/aristath/kirki/wiki/Radio-Controls#creating-a-radio-image-control)
   * [palette](https://github.com/aristath/kirki/wiki/Radio-Controls#creating-a-palette-control)
 * [[Numeric Controls]]
-  * number
-  * slider
+  * [[number]]
+  * [[slider]]
 * [[Upload Controls]]
-  * upload
-  * image
+  * [[upload]]
+  * [[image]]
 * [[Text Controls]]
-  * text
-  * textarea
-  * editor
+  * [[text]]
+  * [[textarea]]
+  * [[editor]]
   * code
 * [[Composite Controls]]
   * spacing
@@ -37,19 +37,7 @@
   * [[custom]]
   * [[dropdown-pages]]
   * [[multicheck]]
-
-# Other Field Types
-
-Usage examples for other field types not documented above. For more details on their arguments please see the _Field Arguments_ section below.
-
-* [[editor]]
-* [[image]]
-* [[number]]
-* [[slider]]
-* [[sortable]]
-* [[text]]
-* [[textarea]]
-* [[upload]]
+  * [[sortable]]
 
 # Field Arguments
 
