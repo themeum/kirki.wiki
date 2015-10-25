@@ -41,6 +41,23 @@
   * [[multicheck]]
   * [[sortable]]
 
+# Functionality Docs
+
+* [[Embedding in a theme]]
+* [[Getting the values of your controls]]
+* [[theme_mods vs options]]
+* [[Properly organizing your controls]]
+* [[Google Fonts Integration]]
+* [[Descriptions & Tooltips to controls]]
+* [[Control visibility of controls]]
+* [[Automating CSS output from controls]]
+* [[Automating postMessage scripts]]
+* [[Color Manipulation with Kirki_Color|Kirki_Color]]
+* [[Registering new control types]]
+* [[Translating strings]]
+* [[Styling the Customizer]]
+* [[Security & Sanitization]]
+
 # Field Arguments
 
 * [[active_callback]]
@@ -63,10 +80,3 @@
 # Other
 
 * [[Getting the values]]
-* [[Google Fonts Integration]]
-* [[Embedding in a theme]]
-* [[Translating strings]]
-* [[Styling the Customizer]]
-* [[Security & Sanitization]]
-* [[Color Manipulation|Kirki_Color]]
-* [[Registering new control types]]
