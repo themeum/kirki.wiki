@@ -12,8 +12,15 @@
   * toggle
 
 * [[Color Controls]]
+  * color
+  * color-alpha
+
 * [[Select Controls]]
 * [[Radio Controls]]
+  * radio
+  * radio-buttonset
+  * radio-image
+  * palette
 
 # Other Field Types
 
