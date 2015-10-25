@@ -1,1 +1,1 @@
-You can read the excellent docs in an excellent tutorial on [developer.wordpress.org](https://developer.wordpress.org/themes/advanced-topics/customizer-api/#customizer-objects)
+You can read the excellent docs about Customizer Objects on [developer.wordpress.org](https://developer.wordpress.org/themes/advanced-topics/customizer-api/#customizer-objects)
