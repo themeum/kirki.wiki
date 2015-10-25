@@ -30,16 +30,20 @@
   * textarea
   * editor
   * code
+* [[Composite Controls]]
+  * spacing
+  * typography
+* [[Miscellaneous Controls]]
+  * [[custom]]
+  * [[dropdown-pages]]
+  * [[multicheck]]
 
 # Other Field Types
 
 Usage examples for other field types not documented above. For more details on their arguments please see the _Field Arguments_ section below.
 
-* [[custom]]
-* [[dropdown-pages]]
 * [[editor]]
 * [[image]]
-* [[multicheck]]
 * [[number]]
 * [[slider]]
 * [[sortable]]
