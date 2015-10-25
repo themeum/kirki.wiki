@@ -87,9 +87,9 @@ You can use the `section` argument to define where you want this control to be r
 
 ### `default`
 
-**string|array required**
+**boolean|string|array required**
 
-Depending on the control type the default value can be a string or an array. Please see the documentation of each field type separate to see what that field expects as value.
+Depending on the control type the default value can be a boolean, a string or an array. Please see the documentation of each field type separate to see what that field expects as value.
 
 > Please keep in mind that you should always use WordPress's i18n functions for your texts so they are translatable. More information on WordPress's i18n functions can be found on the [WordPress Codex](https://codex.wordpress.org/I18n_for_WordPress_Developers).
 
@@ -118,3 +118,27 @@ Descriptions can be used to add instructions and solve some FAQs about your fiel
 Using the help argument you can add tooltips to your controls. We recomment using descriptions instead of tooltips as descriptions are always visible while tooltips require the user to hover the `( i )` icon next to the control in order to see the details. However, in some cases where you want to add a simple description and then some additional information that will solve a few questions from users you can use the tooltips to solve that issue.
 
 > Please keep in mind that you should always use WordPress's i18n functions for your texts so they are translatable. More information on WordPress's i18n functions can be found on the [WordPress Codex](https://codex.wordpress.org/I18n_for_WordPress_Developers).
+
+### `choices`
+
+**array**
+
+Some field types require you to define choices. Examples of such control types are radios & select controls.
+
+Choices are defined as an array. Please see the documentation of each field type for details and examples on how to use the `choices` argument for the field that you're using.
+
+### `output`
+
+Documentation coming soon
+
+### `transport`
+
+Documentation coming soon
+
+### `js_vars`
+
+Documentation coming soon
+
+### `required`
+
+Documentation coming soon
