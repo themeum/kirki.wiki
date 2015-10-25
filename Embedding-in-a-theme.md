@@ -12,3 +12,5 @@ In order to properly do that, please follow the instructions below:
 ```php
 include_once( dirname( __FILE__ ) . '/includes/kirki/kirki.php' );
 ```
+
+Kirki will auto-detect that it's embedded in a theme and the URLs & paths will automatically be adjusted.
