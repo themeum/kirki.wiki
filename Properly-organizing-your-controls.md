@@ -1,1 +1,1 @@
-Properly organizing your controls documentation coming soon
+You can read the excellent docs in an excellent tutorial on [developer.wordpress.org](https://developer.wordpress.org/themes/advanced-topics/customizer-api/#customizer-objects)
