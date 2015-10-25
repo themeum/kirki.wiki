@@ -1,5 +1,13 @@
 ![Kirki Toolkit Documentation](https://cloud.githubusercontent.com/assets/588688/10711934/9fe82206-7a93-11e5-8c6b-60e23a031c68.png)
 
+Numeric controls include:
+* number
+* slider
+
+## Creating a `number` control
+
+![number-control](https://cloud.githubusercontent.com/assets/588688/10715422/34f18d2a-7b1f-11e5-99f8-d738de4c32dd.jpeg)
+
 ```php
 Kirki::add_field( '', array(
     'type'        => 'number',
@@ -13,6 +21,9 @@ Kirki::add_field( '', array(
 ) );
 ```
 
+## Creating a `slider` control
+
+![slider-control](https://cloud.githubusercontent.com/assets/588688/10715421/34d0d116-7b1f-11e5-8e74-1a87701e495c.jpeg)
 
 ```php
 Kirki::add_field( '', array(
