@@ -23,7 +23,7 @@
   * [palette](https://github.com/aristath/kirki/wiki/Radio-Controls#creating-a-palette-control)
 * [[Numeric Controls]]
   * [number](https://github.com/aristath/kirki/wiki/Numeric-Controls#creating-a-number-control)
-  * [slider](https://github.com/aristath/kirki/wiki/Numeric-Controls#creating-a-slider-control
+  * [slider](https://github.com/aristath/kirki/wiki/Numeric-Controls#creating-a-slider-control)
 * [[Upload Controls]]
   * [[upload]]
   * [[image]]
