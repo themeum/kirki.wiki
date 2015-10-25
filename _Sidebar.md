@@ -26,16 +26,16 @@
   * [number](https://github.com/aristath/kirki/wiki/Numeric-Controls#creating-a-number-control)
   * [slider](https://github.com/aristath/kirki/wiki/Numeric-Controls#creating-a-slider-control)
 * [[Upload Controls]]
-  * [[upload]]
-  * [[image]]
+  * [upload](https://github.com/aristath/kirki/wiki/Upload-Controls)
+  * [image](https://github.com/aristath/kirki/wiki/Upload-Controls)
 * [[Text Controls]]
   * [text](https://github.com/aristath/kirki/wiki/Text-Controls#creating-a-text-control)
   * [textarea](https://github.com/aristath/kirki/wiki/Text-Controls#creating-a-textarea-control)
   * [editor](https://github.com/aristath/kirki/wiki/Text-Controls#creating-an-editor-control)
   * [code](https://github.com/aristath/kirki/wiki/Text-Controls#creating-a-code-control)
 * [[Composite Controls]]
-  * [[spacing]]
-  * [[typography]]
+  * [spacing](https://github.com/aristath/kirki/wiki/Composite-Controls)
+  * [typography](https://github.com/aristath/kirki/wiki/Composite-Controls)
 * [[Miscellaneous Controls]]
   * [[custom]]
   * [[dropdown-pages]]
