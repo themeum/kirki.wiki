@@ -2,7 +2,7 @@ When you create a new field using the Kirki API, we automatically create the set
 
 Below is a list of all the arguments you can use when creating a field as well as documentation on each of these arguments.
 
-## Breakdown of a field creation call:
+# Breakdown of a field creation call:
 
 When creating fields you will have to use a syntax like this:
 
@@ -12,3 +12,81 @@ Kirki::add_field( $config_id, $field_arguments )
 
 * `$config_id`: string. See [Getting Started - Creating a configuration](https://github.com/aristath/kirki/wiki/Getting-Started#creating-a-configuration-for-your-project) for details. You can use the configuration to define how your project will save & handle data.
 * `$field_arguments`: array. This is where you can define the properties of your field. Read below for a detailed breakdown of each argument.
+
+# Field arguments
+
+Depending on the control type you want to create, the arguments vary.
+
+## Required arguments
+
+The following arguments are required no matter what field type you create:
+
+### `type`
+
+**string - required**
+
+You can use the `type` argument to define what sort of control you want to create. Kirki supports the following control types:
+
+* checkbox
+* color
+* color-alpha
+* custom
+* dimension
+* editor
+* multicheck
+* number
+* palette
+* preset
+* radio
+* radio-buttonset
+* radio-image
+* repeater
+* select
+* slider
+* sortable
+* spacing
+* switch
+* textarea
+* toggle
+* typography
+
+### `settings`
+
+**string - required**
+
+You can use the `settings` argument to define the ID of your setting. This specifies how the setting will be saved in the WordPress database.
+
+Example:
+
+If you're using `theme_mods` for your fields and you define the `settings` argument of a field to be `my_setting`, then you can get the value of that field by using
+
+```php
+$value = get_theme_mod( 'my_setting', 'default_value' );
+```
+
+If you're using a separate option for each field then you can get the value of your field by using
+```php
+$value = get_option( 'my_setting', 'default_value' );
+```
+
+If you're using serialized options then your setting will be part of an array. In the example below we're assuming that all your settings are saved under an option called `my_option`, so you'll have to do something like this:
+```php
+$my_option_value = get_option( 'my_option', array() );
+if ( ! isset( $my_option_value['my_setting'] ) ) {
+    $value = 'default_value';
+} else {
+    $value = $my_option_value['my_setting'];
+}
+```
+
+### `section`
+
+**string - required**
+
+You can use the `section` argument to define where you want this control to be rendered in your customizer. Without a valid section, fields will not be rendered at all.
+
+### `default`
+
+**string|array required**
+
+Depending on the control type the default value can be a string or an array. Please see the documentation of each field type separate to see what that field expects as value.
