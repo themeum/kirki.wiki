@@ -90,3 +90,31 @@ You can use the `section` argument to define where you want this control to be r
 **string|array required**
 
 Depending on the control type the default value can be a string or an array. Please see the documentation of each field type separate to see what that field expects as value.
+
+> Please keep in mind that you should always use WordPress's i18n functions for your texts so they are translatable. More information on WordPress's i18n functions can be found on the [WordPress Codex](https://codex.wordpress.org/I18n_for_WordPress_Developers).
+
+### `priority`
+
+**integer - required**
+
+You can define a priority for your fields using the `priority` argument. This determines the order in which your controls are rendered inside their sections. lower numbers move a field to the top while larger values move a field to the bottom.
+
+## Other arguments
+
+### `label`
+
+labels are the main title of a control. Though technically not an obligatory field, not including a label is highly unusual and should be avoided. All fields should have a title to help users identify what a control does.
+
+> Please keep in mind that you should always use WordPress's i18n functions for your texts so they are translatable. More information on WordPress's i18n functions can be found on the [WordPress Codex](https://codex.wordpress.org/I18n_for_WordPress_Developers).
+
+### `description`
+
+Descriptions can be used to add instructions and solve some FAQs about your fields. You should use descriptions as much as you can so that the experience your users get are better and self-explanatory.
+
+> Please keep in mind that you should always use WordPress's i18n functions for your texts so they are translatable. More information on WordPress's i18n functions can be found on the [WordPress Codex](https://codex.wordpress.org/I18n_for_WordPress_Developers).
+
+### `help`
+
+Using the help argument you can add tooltips to your controls. We recomment using descriptions instead of tooltips as descriptions are always visible while tooltips require the user to hover the `( i )` icon next to the control in order to see the details. However, in some cases where you want to add a simple description and then some additional information that will solve a few questions from users you can use the tooltips to solve that issue.
+
+> Please keep in mind that you should always use WordPress's i18n functions for your texts so they are translatable. More information on WordPress's i18n functions can be found on the [WordPress Codex](https://codex.wordpress.org/I18n_for_WordPress_Developers).
