@@ -5,6 +5,7 @@ Radio controls can take a lot of forms:
 * radio
 * radio-buttonset
 * radio-image
+* palette
 
 All of the above control types save their values as a simple string. You can define the available options using the `choices` argument and formating them as an array `key => label`.
 
