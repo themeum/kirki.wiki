@@ -36,8 +36,10 @@ The CSS element you want to affect
 
 ### `'function'`
 
-Can be `'css'` or `'html'`.
+Can be `'css'`,`'html'` or `'style'`, 
 
 ### `'property'`
 
 If you set `'function'` to `'css'` then this will allow you to select what CSS you want applied to the selected `'element'`.
+
+If you set `'function'` to `'style'` then this will add a `'style'`element to the `'head'`section of your Customizer live preview with styles set for `'element'` and ´'property'´. Recommend if you want to live preview for example ´'a:hover'´, pseudo-element or style changes that might conflict with existing styles.
