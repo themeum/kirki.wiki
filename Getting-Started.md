@@ -55,7 +55,7 @@ The `Kirki::add_section()` method is nothing more than a wrapper for the WordPre
 ## Creating a Configuration for your project
 
 When you create a project using Kirki, first you have to register a configuration for that project.
-This way, when you add a new field you can reference that configuration and your fields will inherit these congiguration's properties.
+This way, when you add a new field you can reference that configuration and your fields will inherit these configuration's properties.
 
 ```php
 Kirki::add_config( $config_id, $args );
