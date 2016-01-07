@@ -89,7 +89,7 @@ You can use the `section` argument to define where you want this control to be r
 
 **boolean|string|array required**
 
-Depending on the control type the default value can be a boolean, a string or an array. Please see the documentation of each field type separate to see what that field expects as value.
+Depending on the control type the default value can be a boolean, a string or an array. Please see the documentation of each field type separately to see what that field expects as value.
 
 > Please keep in mind that you should always use WordPress's i18n functions for your texts so they are translatable. More information on WordPress's i18n functions can be found on the [WordPress Codex](https://codex.wordpress.org/I18n_for_WordPress_Developers).
 
