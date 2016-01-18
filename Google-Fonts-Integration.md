@@ -31,8 +31,10 @@ Kirki::add_field( '', array(
 	'priority' => 20,
 	'choices'  => Kirki_Fonts::get_font_choices(),
 	'output'   => array(
-		'element'  => 'body',
-		'property' => 'font-family',
+		array(
+			'element'  => 'body',
+			'property' => 'font-family',
+		),
 	),
 ) );
 
@@ -46,8 +48,10 @@ Kirki::add_field( '', array(
 	'priority'    => 22,
 	'choices'     => Kirki_Fonts::get_google_font_subsets(),
 	'output'      => array(
-		'element'  => 'body',
-		'property' => 'font-subset',
+		array(
+			'element'  => 'body',
+			'property' => 'font-subset',
+		),
 	),
 ) );
 
@@ -64,8 +68,10 @@ Kirki::add_field( '', array(
 		'step' => 100,
 	),
 	'output'   => array(
-		'element'  => 'body',
-		'property' => 'font-weight',
+		array(
+			'element'  => 'body',
+			'property' => 'font-weight',
+		),
 	),
 ) );
 
@@ -82,18 +88,20 @@ Kirki::add_field( '', array(
 		'step'  => 1,
 	),
 	'output' => array(
-		'element'  => 'body',
-		'property' => 'font-size',
-		'units'    => 'px',
+		array(
+			'element'  => 'body',
+			'property' => 'font-size',
+			'units'    => 'px',
+		),
 	),
-    'transport' => 'postMessage',
-    'js_vars'   => array(
-        array(
-            'element'  => 'body',
-            'function' => 'css',
-            'property' => 'font-size',
-            'units'    => 'px'
-        ),
-    ),
+	'transport' => 'postMessage',
+	'js_vars'   => array(
+		array(
+			'element'  => 'body',
+			'function' => 'css',
+			'property' => 'font-size',
+			'units'    => 'px'
+		),
+	),
 ) );
 ```
