@@ -3,6 +3,10 @@
 # The Basics
 
 * [[Getting Started]]
+  * [Creating Configuration](https://github.com/aristath/kirki/wiki/Getting-Started#creating-a-configuration-for-your-project)
+  * [Adding Panels](https://github.com/aristath/kirki/wiki/Getting-Started#creating-panels)
+  * [Adding Sections](https://github.com/aristath/kirki/wiki/Getting-Started#creating-sections)
+  * [Adding Fields](https://github.com/aristath/kirki/wiki/Getting-Started#adding-fields)
 * [[Field Structure]]
 
 # Field Categories
