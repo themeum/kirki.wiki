@@ -129,7 +129,27 @@ Choices are defined as an array. Please see the documentation of each field type
 
 ### `output`
 
-Documentation coming soon
+You can use the `output` argument to have Kirki automatically generate CSS for you.
+`output` is defined as an array of arrays like this:
+
+```php
+'output' => array(
+	array(
+		'element'           => 'body',
+		'property'          => 'font-size',
+		'units'             => 'px',
+	),
+	array(
+		'element'           => 'body a',
+		'property'          => 'font-size',
+		'sanitize_callback' => 'my_custom_function',
+		'media_query'       => '@media (max-width: 600px)',
+		'prefix'            => '',
+		'suffix'            => ' !important',
+		'units'             => 'px',
+	)
+)
+```
 
 ### `transport`
 
