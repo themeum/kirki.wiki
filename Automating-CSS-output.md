@@ -41,3 +41,8 @@ As `element` you define a CSS element in your document that you want to affect.
 As `property` you can use any valid CSS property.
 
 As `units` you can use any valid CSS unit (for example `px`, `em`, `rem` etc.)
+
+Other arguments you can use:
+* `prefix`
+* `suffix`
+* `media_query` (for example `@media (max-width: 600px)`)
