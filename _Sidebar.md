@@ -39,7 +39,7 @@
 
 # Field Arguments
 
-* [[Automating CSS output]]
+* [[Output|Automating CSS output]]
 
 # Functionality Docs
 
