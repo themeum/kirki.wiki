@@ -1,64 +1,13 @@
 ![Kirki Toolkit Documentation](https://cloud.githubusercontent.com/assets/588688/10711934/9fe82206-7a93-11e5-8c6b-60e23a031c68.png)
 
-The Customizer in WordPress has a [WordPress Customizer API Reference](https://developer.wordpress.org/themes/advanced-topics/customizer-api/) that you should learn how to use.
-
-Kirki is not a replacement for that API, nor is it something that should be used without prior knowledge of the core WordPress Customizer APIs.
-
-## Getting familiar with the Customizer structure
-
-The customizer has Panels, Sections and Controls.
-
-When you create a field, a control is created for that field, and it is that control that allows users to edit the options you have in your theme.
-
-To help properly organise the controls in the customizer, all fields *must* be assigned to a section. Optionally you can also create panels that will contain the sections you create.
-
-## Creating Panels
-
-Panels are wrappers for sections, a way to group multiple sections together.
-
-To see how to create Panels using the WordPress Customizer API please take a look at [these docs](https://developer.wordpress.org/themes/advanced-topics/customizer-api/#panels).
-
-#### Adding panels using the Kirki API
-
-```php
-Kirki::add_panel( 'panel_id', array(
-    'priority'    => 10,
-    'title'       => __( 'My Title', 'textdomain' ),
-    'description' => __( 'My Description', 'textdomain' ),
-) );
-```
-
-The `Kirki::add_panel()` method is nothing more than a wrapper for the WordPress customizer API and therefore follows the exact same syntax. More information on WordPress Customizer Panels can be found on the [WordPress Codex](https://developer.wordpress.org/themes/advanced-topics/customizer-api/#panels)
-
-## Creating Sections
-
-Sections are wrappers for fields, a way to group multiple fields together.
-All fields must belong to a section, no field can be an orphan.
-
-To see how to create Sections using the WordPress Customizer API please take a look at [these docs](https://developer.wordpress.org/themes/advanced-topics/customizer-api/#sections).
-
-#### Adding sections using the Kirki API
-
-```php
-Kirki::add_section( 'custom_css', array(
-    'title'          => __( 'Custom CSS' ),
-    'description'    => __( 'Add custom CSS here' ),
-    'panel'          => '', // Not typically needed.
-    'priority'       => 160,
-    'capability'     => 'edit_theme_options',
-    'theme_supports' => '', // Rarely needed.
-) );
-```
-
-The `Kirki::add_section()` method is nothing more than a wrapper for the WordPress customizer API and therefore follows the exact same syntax. More information on WordPress Customizer Sections can be found on the [WordPress Codex](https://developer.wordpress.org/themes/advanced-topics/customizer-api/#sections)
+Kirki is not a replacement for the [WordPress Customizer API](https://developer.wordpress.org/themes/advanced-topics/customizer-api/), so we advise you to familiarize yourself with it because the concepts we use are based on the WordPress core API.
 
 ## Creating a Configuration for your project
 
-When you create a project using Kirki, first you have to register a configuration for that project.
-This way, when you add a new field you can reference that configuration and your fields will inherit these configuration's properties.
+When you create a project in Kirki, the first thing you have to do is **create a configuration**. Configurations allow each project to use a different setup and act as identifiers so it's important you create one. Fields that belong to your configuration will inherit your config properties.
 
 ```php
-Kirki::add_config( $config_id, $args );
+Kirki::add_config( $cAonfig_id, $args );
 ```
 
 Example:
@@ -78,6 +27,41 @@ To create a field that will then use this configuration you can add your fields 
 Kirki::add_field( 'my_theme', $field_args );
 ```
 
+## Creating Panels
+
+Panels are wrappers for sections, a way to group multiple sections together. To see how to create Panels using the WordPress Customizer API please take a look at [these docs](https://developer.wordpress.org/themes/advanced-topics/customizer-api/#panels).
+
+#### Adding panels using the Kirki API
+
+```php
+Kirki::add_panel( 'panel_id', array(
+    'priority'    => 10,
+    'title'       => __( 'My Title', 'textdomain' ),
+    'description' => __( 'My Description', 'textdomain' ),
+) );
+```
+
+The `Kirki::add_panel()` method is nothing more than a wrapper for the WordPress customizer API and therefore follows the exact same syntax. More information on WordPress Customizer Panels can be found on the [WordPress Codex](https://developer.wordpress.org/themes/advanced-topics/customizer-api/#panels)
+
+## Creating Sections
+
+Sections are wrappers for fields, a way to group multiple fields together. All fields must belong to a section, no field can be an orphan. To see how to create Sections using the WordPress Customizer API please take a look at [these docs](https://developer.wordpress.org/themes/advanced-topics/customizer-api/#sections).
+
+#### Adding sections using the Kirki API
+
+```php
+Kirki::add_section( 'custom_css', array(
+    'title'          => __( 'Custom CSS' ),
+    'description'    => __( 'Add custom CSS here' ),
+    'panel'          => '', // Not typically needed.
+    'priority'       => 160,
+    'capability'     => 'edit_theme_options',
+    'theme_supports' => '', // Rarely needed.
+) );
+```
+
+The `Kirki::add_section()` method is nothing more than a wrapper for the WordPress customizer API and therefore follows the exact same syntax. More information on WordPress Customizer Sections can be found on the [WordPress Codex](https://developer.wordpress.org/themes/advanced-topics/customizer-api/#sections)
+
 ## Adding Fields
 
 If you are familiar with the WordPress Customizer API then this will be a lot easier for you.
@@ -94,7 +78,7 @@ Kirki::add_field( 'my_config', array(
 ) );
 ```
 
-This of course requires that you have first created a `'my_config'` configuration as documented on the [Creating a Configuration for your Project](#creating-a-configuration-for-your-project) section above.
+This of course requires that you have first created a `'my_config'` configuration.
 
 What Kirki does internally would look something like this:
 ```php
@@ -115,6 +99,7 @@ function my_custom_text_settings( $wp_customize ) {
 		'type'        => 'text',
 		'priority'    => 10
     ) );
+
 }
 add_action( 'customize_register', 'my_custom_text_settings' );
 ```
