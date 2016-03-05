@@ -36,13 +36,13 @@ Kirki::add_field( 'dummy_config', array(
 	),
 ) );
 ```
-As `element` you define a CSS element in your document that you want to affect.
 
-As `property` you can use any valid CSS property.
+#### Arguments you can use inside each `output` array:
 
-As `units` you can use any valid CSS unit (for example `px`, `em`, `rem` etc.)
-
-Other arguments you can use:
-* `prefix`
-* `suffix`
-* `media_query` (for example `@media (max-width: 600px)`)
+* `element`: (**string|array**) Defines a CSS element in your document that you want to affect. If you want to affect multiple elements, format them as an array. Example: `'element' => array( 'h1', 'h2', 'h3' )`.
+* `property`: (**string**) Use any valid CSS property.
+* `prefix`: (**string**) The value entered here will be prepended to the value of the field.
+* `units`: (**string**) The value entered here will be appended to the value of the field (for example `px`, `em`, `rem` etc.)
+* `suffix`: (**string**) The value entered here will be appended to the value of the field **after** the `suffix`. Example: ` !important`.
+* `media_query`: (**string**) Allows you to define a custom CSS media query for this output. Example: `@media (max-width: 600px)`.
+* `exclude`: (**string**) Define a value that will be excluded. If your example you use `'exclude' => '14',` then if the value of the field is 14, the field will not output any CSS.
