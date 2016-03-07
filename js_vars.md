@@ -1,0 +1,1 @@
+<a href=""><img src="http://beta.themewarrior.com/upvote/wp-content/themes/upvote/images/ad-960x90.jpg" /></a>
