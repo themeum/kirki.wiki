@@ -153,12 +153,58 @@ You can use the `output` argument to have Kirki automatically generate CSS for y
 
 ### `transport`
 
-Documentation coming soon
+You can use the `transport` argument to define how your options will be applied to the preview. There are 2 choices available: `refresh` and `postMessage`. If you use the `postMessage` method, you can either write your own Javascript to change things in the preview area or use the `js_vars` argument.
+If you decide to write your own scripts, we advise you to first read [this post on developer.wordpress.org](https://developer.wordpress.org/themes/advanced-topics/customizer-api/#using-postmessage-for-improved-setting-previewing) as well as this [blog post on Otto's blog](http://ottopress.com/2012/how-to-leverage-the-theme-customizer-in-your-own-themes/).
 
 ### `js_vars`
 
-Documentation coming soon
+**IMPORTANT NOTE: We plan to deprecate `js_vars` in a future release and have scripts auto-generated when possible from the `output` argument.**
+
+You can use the `js_vars` argument to let Kirki auto-generate the scripts required for your controls if you want to use the `postMessage` method.
+The format is similar to that used in the `output` argument, with the addition of a `function` argument:
+
+```php
+'js_vars' => array(
+	array(
+		'element'     => 'body',
+		'property'    => 'font-size',
+		'units'       => 'px',
+		'function'    => 'css',
+	),
+	array(
+		'element'     => 'body a',
+		'property'    => 'font-size',
+		'prefix'      => '',
+		'suffix'      => ' !important',
+		'units'       => 'px',
+		'function'    => 'css',
+	),
+)
+```
 
 ### `required`
 
-Documentation coming soon
+You can use the `required` argument to define field dependencies.
+In other words, if you want to show or hide a field conditionally based on the values of other controls in the customizer you can use something like this:
+
+```php
+'required'    => array(
+	array(
+		'setting'  => 'checkbox_demo',
+		'operator' => '==',
+		'value'    => true,
+	),
+),
+```
+
+It is formatted as an array of arrays so you can add multiple dependencies.
+As `operator` you can use any of the following:
+* `===` : uses PHP's `===` to evaluate the value
+* `==`, `=`, `equal`, `equals` : uses PHP's `==` to evaluate the value
+* `!==1 : uses PHP's `!==` to evaluate the value
+* `!=`, `not equal` : uses PHP's `!==` to evaluate the value
+* `>=`, `greater or equal`, `equal or greater` : uses PHP's `>=` to evaluate the value
+* `<=`, `smaller or equal`, `equal or smaller`: uses PHP's `<=` to evaluate the value
+* `>`, `greater` : uses PHP's `>` to evaluate the value
+* `<`, `smaller` : uses PHP's `<` to evaluate the value
+* `contains`, `in` : If the context is an array then we'll check if the value defined exists in the array (using PHP's [`in_array()`](http://php.net/manual/en/function.in-array.php) function. If on the other hand the context is a string then we'll check if the string contains the value defined using PHP's [`strpos()`](http://php.net/manual/en/function.strpos.php) and checking not the position of the string but whether the result returns `false` or not (using `===` for safety).
