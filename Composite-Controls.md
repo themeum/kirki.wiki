@@ -1,1 +1,0 @@
-Composite Controls documentation coming soon

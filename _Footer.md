@@ -1,2 +1,2 @@
-Kirki is evolving! These docs apply to the [github version](https://github.com/reduxframework/kirki) of the plugin and not the stable version on [wordpress.org](https://wordpress.org/plugins/kirki/).
-We'll be releasing this new API and all the goodies that come with it to the wordpress.org repository soon.
+The documentation for Kirki has changed!
+You can now find the new docs inside the "docs" folder of the plugin here: [https://github.com/aristath/kirki/tree/develop/docs](https://github.com/aristath/kirki/tree/develop/docs).

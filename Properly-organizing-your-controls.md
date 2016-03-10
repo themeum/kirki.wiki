@@ -1,1 +1,0 @@
-You can read the excellent docs about Customizer Objects on [developer.wordpress.org](https://developer.wordpress.org/themes/advanced-topics/customizer-api/#customizer-objects)
